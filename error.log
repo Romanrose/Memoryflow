@@ -1,0 +1,545 @@
+2026-06-13 23:09:58 - Error: .
+ Solution: def words_string(s):
+    import re
+    return re.split('[ ,]+', s.strip()).
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert True, "This prints if this assert fails 1 (good for debugging!)"
+    assert candidate("Hi, my name is John") == ["Hi", "my", "name", "is", "John"]
+    assert candidate("One, two, three, four, five, six") == ["One", "two", "three", "four", "five", "six"]
+    assert candidate("Hi, my name") == ["Hi", "my", "name"]
+    assert candidate("One,, two, three, four, five, six,") == ["One", "two", "three", "four", "five", "six"]
+
+    # Check some edge cases that are easy to work out by hand.
+    assert True, "This prints if this assert fails 2 (also good for debugging!)"
+    assert candidate("") == []
+    assert candidate("ahmed     , gamal") == ["ahmed", "gamal"]
+
+
+2026-06-13 23:09:59 - Error: .
+ Solution: def order_by_points(nums):
+
+    def digit_sum(n):
+        s = 0
+        n = abs(n)
+        while n:
+            s += n % 10
+            n //= 10
+        return s
+    return sorted(nums, key=lambda x: (digit_sum(x), nums.index(x))).
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]
+    assert candidate([1234,423,463,145,2,423,423,53,6,37,3457,3,56,0,46]) == [0, 2, 3, 6, 53, 423, 423, 423, 1234, 145, 37, 46, 56, 463, 3457]
+    assert candidate([]) == []
+    assert candidate([1, -11, -32, 43, 54, -98, 2, -3]) == [-3, -32, -98, -11, 1, 2, 43, 54]
+    assert candidate([1,2,3,4,5,6,7,8,9,10,11]) == [1, 10, 2, 11, 3, 4, 5, 6, 7, 8, 9]
+    assert candidate([0,6,6,-76,-21,23,4]) == [-76, -21, 0, 4, 23, 6, 6]
+
+    # Check some edge cases that are easy to work out by hand.
+    assert True, "This prints if this assert fails 2 (also good for debugging!)"
+
+
+2026-06-13 23:09:59 - Error: .
+ Solution: def do_algebra(operator, operand):
+    result = operand[0]
+    for i, op in enumerate(operator):
+        if op == '+':
+            result += operand[i + 1]
+        elif op == '-':
+            result -= operand[i + 1]
+        elif op == '*':
+            result *= operand[i + 1]
+        elif op == '//':
+            result //= operand[i + 1]
+        elif op == '**':
+            result **= operand[i + 1]
+    return result.
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate(['**', '*', '+'], [2, 3, 4, 5]) == 37
+    assert candidate(['+', '*', '-'], [2, 3, 4, 5]) == 9
+    assert candidate(['//', '*'], [7, 3, 4]) == 8, "This prints if this assert fails 1 (good for debugging!)"
+
+    # Check some edge cases that are easy to work out by hand.
+    assert True, "This prints if this assert fails 2 (also good for debugging!)"
+
+
+2026-06-13 23:09:59 - Error: .
+ Solution: def is_nested(string):
+    """
+    Create a function that takes a string as input which contains only square brackets.
+    The function should return True if and only if there is a valid subsequence of brackets 
+    where at least one bracket in the subsequence is nested.
+    """
+    open_count = 0
+    nested_possible = False
+    for ch in string:
+        if ch == '[':
+            open_count += 1
+        elif ch == ']':
+            if open_count > 0:
+                open_count -= 1
+                nested_possible = True
+            else:
+                open_count = 0
+    return nested_possible.
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate('[[]]') == True, "This prints if this assert fails 1 (good for debugging!)"
+    assert candidate('[]]]]]]][[[[[]') == False
+    assert candidate('[][]') == False
+    assert candidate(('[]')) == False
+    assert candidate('[[[[]]]]') == True
+    assert candidate('[]]]]]]]]]]') == False
+    assert candidate('[][][[]]') == True
+    assert candidate('[[]') == False
+    assert candidate('[]]') == False
+    assert candidate('[[]][[') == True
+    assert candidate('[[][]]') == True
+
+    # Check some edge cases that are easy to work out by hand.
+    assert candidate('') == False, "This prints if this assert fails 2 (also good for debugging!)"
+    assert candidate('[[[[[[[[') == False
+    assert candidate(']]]]]]]]') == False
+
+
+2026-06-13 23:10:15 - Error: .
+ Solution: def order_by_points(nums):
+
+    def digit_sum(n):
+        s = 0
+        n = abs(n)
+        while n:
+            s += n % 10
+            n //= 10
+        return s
+    return sorted(nums, key=lambda x: (digit_sum(x), nums.index(x))).
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]
+    assert candidate([1234,423,463,145,2,423,423,53,6,37,3457,3,56,0,46]) == [0, 2, 3, 6, 53, 423, 423, 423, 1234, 145, 37, 46, 56, 463, 3457]
+    assert candidate([]) == []
+    assert candidate([1, -11, -32, 43, 54, -98, 2, -3]) == [-3, -32, -98, -11, 1, 2, 43, 54]
+    assert candidate([1,2,3,4,5,6,7,8,9,10,11]) == [1, 10, 2, 11, 3, 4, 5, 6, 7, 8, 9]
+    assert candidate([0,6,6,-76,-21,23,4]) == [-76, -21, 0, 4, 23, 6, 6]
+
+    # Check some edge cases that are easy to work out by hand.
+    assert True, "This prints if this assert fails 2 (also good for debugging!)"
+
+
+2026-06-13 23:10:18 - Error: .
+ Solution: def do_algebra(operator, operand):
+    result = operand[0]
+    for i, op in enumerate(operator):
+        if op == '+':
+            result += operand[i + 1]
+        elif op == '-':
+            result -= operand[i + 1]
+        elif op == '*':
+            result *= operand[i + 1]
+        elif op == '//':
+            result //= operand[i + 1]
+        elif op == '**':
+            result **= operand[i + 1]
+    return result.
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate(['**', '*', '+'], [2, 3, 4, 5]) == 37
+    assert candidate(['+', '*', '-'], [2, 3, 4, 5]) == 9
+    assert candidate(['//', '*'], [7, 3, 4]) == 8, "This prints if this assert fails 1 (good for debugging!)"
+
+    # Check some edge cases that are easy to work out by hand.
+    assert True, "This prints if this assert fails 2 (also good for debugging!)"
+
+
+2026-06-13 23:10:23 - Error: .
+ Solution: def is_nested(string):
+    if not string:
+        return False
+    open_brackets = []
+    close_brackets = []
+    for i, ch in enumerate(string):
+        if ch == '[':
+            open_brackets.append(i)
+        elif ch == ']':
+            close_brackets.append(i)
+    if not open_brackets or not close_brackets:
+        return False
+    for o in open_brackets:
+        for c in close_brackets:
+            if c > o:
+                for o2 in open_brackets:
+                    if o < o2 < c:
+                        return True
+                for c2 in close_brackets:
+                    if o < c2 < c:
+                        return True
+    return False.
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate('[[]]') == True, "This prints if this assert fails 1 (good for debugging!)"
+    assert candidate('[]]]]]]][[[[[]') == False
+    assert candidate('[][]') == False
+    assert candidate(('[]')) == False
+    assert candidate('[[[[]]]]') == True
+    assert candidate('[]]]]]]]]]]') == False
+    assert candidate('[][][[]]') == True
+    assert candidate('[[]') == False
+    assert candidate('[]]') == False
+    assert candidate('[[]][[') == True
+    assert candidate('[[][]]') == True
+
+    # Check some edge cases that are easy to work out by hand.
+    assert candidate('') == False, "This prints if this assert fails 2 (also good for debugging!)"
+    assert candidate('[[[[[[[[') == False
+    assert candidate(']]]]]]]]') == False
+
+
+2026-06-13 23:11:05 - Error: .
+ Solution: def order_by_points(nums):
+
+    def digit_sum(n):
+        s = 0
+        n = abs(n)
+        while n:
+            s += n % 10
+            n //= 10
+        return s
+    return sorted(nums, key=lambda x: (digit_sum(x), nums.index(x))).
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]
+    assert candidate([1234,423,463,145,2,423,423,53,6,37,3457,3,56,0,46]) == [0, 2, 3, 6, 53, 423, 423, 423, 1234, 145, 37, 46, 56, 463, 3457]
+    assert candidate([]) == []
+    assert candidate([1, -11, -32, 43, 54, -98, 2, -3]) == [-3, -32, -98, -11, 1, 2, 43, 54]
+    assert candidate([1,2,3,4,5,6,7,8,9,10,11]) == [1, 10, 2, 11, 3, 4, 5, 6, 7, 8, 9]
+    assert candidate([0,6,6,-76,-21,23,4]) == [-76, -21, 0, 4, 23, 6, 6]
+
+    # Check some edge cases that are easy to work out by hand.
+    assert True, "This prints if this assert fails 2 (also good for debugging!)"
+
+
+2026-06-13 23:11:23 - Error: .
+ Solution: def is_nested(string):
+    open_count = 0
+    max_depth = 0
+    for ch in string:
+        if ch == '[':
+            open_count += 1
+            if open_count > max_depth:
+                max_depth = open_count
+        elif ch == ']':
+            if open_count > 0:
+                open_count -= 1
+    return max_depth >= 2.
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate('[[]]') == True, "This prints if this assert fails 1 (good for debugging!)"
+    assert candidate('[]]]]]]][[[[[]') == False
+    assert candidate('[][]') == False
+    assert candidate(('[]')) == False
+    assert candidate('[[[[]]]]') == True
+    assert candidate('[]]]]]]]]]]') == False
+    assert candidate('[][][[]]') == True
+    assert candidate('[[]') == False
+    assert candidate('[]]') == False
+    assert candidate('[[]][[') == True
+    assert candidate('[[][]]') == True
+
+    # Check some edge cases that are easy to work out by hand.
+    assert candidate('') == False, "This prints if this assert fails 2 (also good for debugging!)"
+    assert candidate('[[[[[[[[') == False
+    assert candidate(']]]]]]]]') == False
+
+
+2026-06-13 23:17:44 - Error: .
+ Solution: def order_by_points(nums):
+
+    def digit_sum(n):
+        s = 0
+        n = abs(n)
+        while n:
+            s += n % 10
+            n //= 10
+        return s
+    return sorted(nums, key=lambda x: (digit_sum(x), nums.index(x))).
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]
+    assert candidate([1234,423,463,145,2,423,423,53,6,37,3457,3,56,0,46]) == [0, 2, 3, 6, 53, 423, 423, 423, 1234, 145, 37, 46, 56, 463, 3457]
+    assert candidate([]) == []
+    assert candidate([1, -11, -32, 43, 54, -98, 2, -3]) == [-3, -32, -98, -11, 1, 2, 43, 54]
+    assert candidate([1,2,3,4,5,6,7,8,9,10,11]) == [1, 10, 2, 11, 3, 4, 5, 6, 7, 8, 9]
+    assert candidate([0,6,6,-76,-21,23,4]) == [-76, -21, 0, 4, 23, 6, 6]
+
+    # Check some edge cases that are easy to work out by hand.
+    assert True, "This prints if this assert fails 2 (also good for debugging!)"
+
+
+2026-06-13 23:18:03 - Error: .
+ Solution: def is_nested(string):
+    open_count = 0
+    max_open = 0
+    for ch in string:
+        if ch == '[':
+            open_count += 1
+            max_open = max(max_open, open_count)
+        elif open_count > 0:
+            open_count -= 1
+    return max_open >= 2.
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate('[[]]') == True, "This prints if this assert fails 1 (good for debugging!)"
+    assert candidate('[]]]]]]][[[[[]') == False
+    assert candidate('[][]') == False
+    assert candidate(('[]')) == False
+    assert candidate('[[[[]]]]') == True
+    assert candidate('[]]]]]]]]]]') == False
+    assert candidate('[][][[]]') == True
+    assert candidate('[[]') == False
+    assert candidate('[]]') == False
+    assert candidate('[[]][[') == True
+    assert candidate('[[][]]') == True
+
+    # Check some edge cases that are easy to work out by hand.
+    assert candidate('') == False, "This prints if this assert fails 2 (also good for debugging!)"
+    assert candidate('[[[[[[[[') == False
+    assert candidate(']]]]]]]]') == False
+
+
+2026-06-13 23:18:50 - Error: .
+ Solution: def order_by_points(nums):
+    if not nums:
+        return []
+
+    def digit_sum(n):
+        return sum((int(d) for d in str(abs(n))))
+    indexed = [(digit_sum(num), i, num) for i, num in enumerate(nums)]
+    indexed.sort(key=lambda x: (x[0], x[1]))
+    return [item[2] for item in indexed].
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]
+    assert candidate([1234,423,463,145,2,423,423,53,6,37,3457,3,56,0,46]) == [0, 2, 3, 6, 53, 423, 423, 423, 1234, 145, 37, 46, 56, 463, 3457]
+    assert candidate([]) == []
+    assert candidate([1, -11, -32, 43, 54, -98, 2, -3]) == [-3, -32, -98, -11, 1, 2, 43, 54]
+    assert candidate([1,2,3,4,5,6,7,8,9,10,11]) == [1, 10, 2, 11, 3, 4, 5, 6, 7, 8, 9]
+    assert candidate([0,6,6,-76,-21,23,4]) == [-76, -21, 0, 4, 23, 6, 6]
+
+    # Check some edge cases that are easy to work out by hand.
+    assert True, "This prints if this assert fails 2 (also good for debugging!)"
+
+
+2026-06-13 23:22:10 - Error: .
+ Solution: def extract_freq(test_list):
+    return len(set(test_list)).
+ Test: def check():
+    assert extract_freq([(3, 4), (1, 2), (4, 3), (5, 6)] ) == 3
+    assert extract_freq([(4, 15), (2, 3), (5, 4), (6, 7)] ) == 4
+    assert extract_freq([(5, 16), (2, 3), (6, 5), (6, 9)] ) == 4
+
+2026-06-13 23:22:10 - Error: .
+ Solution: def snake_to_camel(word):
+    parts = word.split('_')
+    return parts[0] + ''.join((p.capitalize() for p in parts[1:])).
+ Test: def check():
+    assert snake_to_camel('python_program')=='PythonProgram'
+    assert snake_to_camel('python_language')==('PythonLanguage')
+    assert snake_to_camel('programming_language')==('ProgrammingLanguage')
+
+2026-06-13 23:22:10 - Error: .
+ Solution: import cmath
+def angle_complex(a, b):
+    z = complex(a, b)
+    return cmath.phase(z).
+ Test: def check():
+    assert math.isclose(angle_complex(0,1j), 1.5707963267948966, rel_tol=0.001)
+    assert math.isclose(angle_complex(2,1j), 0.4636476090008061, rel_tol=0.001)
+    assert math.isclose(angle_complex(0,2j), 1.5707963267948966, rel_tol=0.001)
+
+2026-06-13 23:22:11 - Error: .
+ Solution: def surfacearea_cylinder(r, h):
+    import math
+    return 2 * math.pi * r * h + 2 * math.pi * r ** 2.
+ Test: def check():
+    assert surfacearea_cylinder(10,5)==942.45
+    assert surfacearea_cylinder(4,5)==226.18800000000002
+    assert surfacearea_cylinder(4,10)==351.848
+
+2026-06-13 23:22:11 - Error: .
+ Solution: import re
+def start_withp(words):
+    result = []
+    for word in words:
+        if re.match('^[pP]', word):
+            result.append(word)
+            if len(result) == 2:
+                break
+    return result.
+ Test: def check():
+    assert start_withp(["Python PHP", "Java JavaScript", "c c++"])==('Python', 'PHP')
+    assert start_withp(["Python Programming","Java Programming"])==('Python','Programming')
+    assert start_withp(["Pqrst Pqr","qrstuv"])==('Pqrst','Pqr')
+
+2026-06-13 23:22:29 - Error: .
+ Solution: def round_and_sum(list1):
+    rounded_sum = sum((round(num) for num in list1))
+    result = rounded_sum * len(list1)
+    print(result).
+ Test: def check():
+    assert round_and_sum([22.4, 4.0, -16.22, -9.10, 11.00, -12.22, 14.20, -5.20, 17.50])==243
+    assert round_and_sum([5,2,9,24.3,29])==345
+    assert round_and_sum([25.0,56.7,89.2])==513
+
+2026-06-13 23:22:29 - Error: .
+ Solution: def remove_odd(str1):
+    return str1[::2].
+ Test: def check():
+    assert remove_odd("python")==("yhn")
+    assert remove_odd("program")==("rga")
+    assert remove_odd("language")==("agae")
+
+2026-06-13 23:22:31 - Error: .
+ Solution: def harmonic_sum(n):
+    total = 0.0
+    for i in range(1, n):
+        total += 1 / i
+    return total.
+ Test: def check():
+    assert math.isclose(harmonic_sum(7), 2.5928571428571425, rel_tol=0.001)
+    assert math.isclose(harmonic_sum(4), 2.083333333333333, rel_tol=0.001)
+    assert math.isclose(harmonic_sum(19), 3.547739657143682, rel_tol=0.001)
+
+2026-06-13 23:22:37 - Error: .
+ Solution: def is_nested(string):
+    if len(string) < 4:
+        return False
+    open_brackets = 0
+    nested_possible = False
+    for ch in string:
+        if ch == '[':
+            open_brackets += 1
+        elif ch == ']':
+            if open_brackets > 0:
+                open_brackets -= 1
+                if open_brackets > 0:
+                    nested_possible = True
+    return nested_possible.
+ Test: def check(candidate):
+
+    # Check some simple cases
+    assert candidate('[[]]') == True, "This prints if this assert fails 1 (good for debugging!)"
+    assert candidate('[]]]]]]][[[[[]') == False
+    assert candidate('[][]') == False
+    assert candidate(('[]')) == False
+    assert candidate('[[[[]]]]') == True
+    assert candidate('[]]]]]]]]]]') == False
+    assert candidate('[][][[]]') == True
+    assert candidate('[[]') == False
+    assert candidate('[]]') == False
+    assert candidate('[[]][[') == True
+    assert candidate('[[][]]') == True
+
+    # Check some edge cases that are easy to work out by hand.
+    assert candidate('') == False, "This prints if this assert fails 2 (also good for debugging!)"
+    assert candidate('[[[[[[[[') == False
+    assert candidate(']]]]]]]]') == False
+
+
+2026-06-13 23:22:38 - Error: .
+ Solution: def sum_div(number):
+    if number <= 0:
+        return 0
+    total = 0
+    for i in range(1, int(number ** 0.5) + 1):
+        if number % i == 0:
+            total += i
+            if i != number // i:
+                total += number // i
+    return total.
+ Test: def check():
+    assert sum_div(8)==7
+    assert sum_div(12)==16
+    assert sum_div(7)==1
+
+2026-06-13 23:22:39 - Error: .
+ Solution: import math
+def is_polite(n):
+    if n == 1:
+        return 1
+    return n + int(math.log2(n + math.log2(n))).
+ Test: def check():
+    assert is_polite(7) == 11
+    assert is_polite(4) == 7
+    assert is_polite(9) == 13
+
+2026-06-13 23:22:52 - Error: .
+ Solution: def find_sum(arr):
+    freq = {}
+    for num in arr:
+        freq[num] = freq.get(num, 0) + 1
+    total = 0
+    for num, count in freq.items():
+        if count == 1:
+            total += num
+    return total.
+ Test: def check():
+    assert find_sum([1,2,3,1,1,4,5,6]) == 21
+    assert find_sum([1,10,9,4,2,10,10,45,4]) == 71
+    assert find_sum([12,10,9,45,2,10,10,45,10]) == 78
+
+2026-06-13 23:23:03 - Error: .
+ Solution: def rgb_to_hsv(r, g, b):
+    r, g, b = (r / 255.0, g / 255.0, b / 255.0)
+    cmax = max(r, g, b)
+    cmin = min(r, g, b)
+    diff = cmax - cmin
+    if cmax == cmin:
+        h = 0
+    elif cmax == r:
+        h = (60 * ((g - b) / diff) + 360) % 360
+    elif cmax == g:
+        h = (60 * ((b - r) / diff) + 120) % 360
+    else:
+        h = (60 * ((r - g) / diff) + 240) % 360
+    if cmax == 0:
+        s = 0
+    else:
+        s = diff / cmax * 100
+    v = cmax * 100
+    return (round(h, 2), round(s, 2), round(v, 2)).
+ Test: def check():
+    assert rgb_to_hsv(255, 255, 255)==(0, 0.0, 100.0)
+    assert rgb_to_hsv(0, 215, 0)==(120.0, 100.0, 84.31372549019608)
+    assert rgb_to_hsv(10, 215, 110)==(149.26829268292684, 95.34883720930233, 84.31372549019608)
+
+2026-06-13 23:23:07 - Error: .
+ Solution: def string_to_tuple(str1):
+    return tuple(str1).
+ Test: def check():
+    assert string_to_tuple("python 3.0")==('p', 'y', 't', 'h', 'o', 'n', '3', '.', '0')
+    assert string_to_tuple("item1")==('i', 't', 'e', 'm', '1')
+    assert string_to_tuple("15.10")==('1', '5', '.', '1', '0')
+
+2026-06-13 23:26:25 - Error: .
+ Solution: def snake_to_camel(word):
+    parts = word.split('_')
+    return parts[0] + ''.join((p.capitalize() for p in parts[1:])).
+ Test: def check():
+    assert snake_to_camel('python_program')=='PythonProgram'
+    assert snake_to_camel('python_language')==('PythonLanguage')
+    assert snake_to_camel('programming_language')==('ProgrammingLanguage')
+

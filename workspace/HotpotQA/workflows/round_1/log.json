@@ -1,0 +1,1220 @@
+[
+    {
+        "question": "What is the British acceptation of the type of sedan the Maruti Suzuki Dzire is? ",
+        "right_answer": "small family car",
+        "model_output": "Based on the context provided, the Maruti Suzuki Dzire is a subcompact sedan. The British acceptation for a car of this size is a **small family car**.",
+        "extracted_output": "Based on the context provided, the Maruti Suzuki Dzire is a subcompact sedan. The British acceptation for a car of this size is a **small family car**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Beer Wars covers the differences between large corporate breweries, and small breweries, such as what brewery that is headquartered in Escondido, california?",
+        "right_answer": "Stone Brewing",
+        "model_output": "Based on the context provided, the brewery headquartered in Escondido, California, that is covered in *Beer Wars* is **Stone Brewing**.",
+        "extracted_output": "Based on the context provided, the brewery headquartered in Escondido, California, that is covered in *Beer Wars* is **Stone Brewing**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In what order does Three Colours: Blue appear in the Three Colours trilogy?",
+        "right_answer": "first",
+        "model_output": "Based on the provided text, \"Three Colours: Blue\" is the first of the three films in the \"Three Colours\" trilogy.",
+        "extracted_output": "Based on the provided text, \"Three Colours: Blue\" is the first of the three films in the \"Three Colours\" trilogy.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which system of parliament was modeled after the United Kingdom and is also used in Canada? ",
+        "right_answer": "Westminster system",
+        "model_output": "Based on the provided text, the system of parliament modeled after the United Kingdom and used in Canada is the **Westminster system**.",
+        "extracted_output": "Based on the provided text, the system of parliament modeled after the United Kingdom and used in Canada is the **Westminster system**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In which county is the English king Harold Godwinson buried?",
+        "right_answer": "Essex",
+        "model_output": "Based on the provided text, Harold Godwinson is buried at Waltham Abbey. The text states that Waltham Abbey is in Essex, England. Therefore, the county is **Essex**.",
+        "extracted_output": "Based on the provided text, Harold Godwinson is buried at Waltham Abbey. The text states that Waltham Abbey is in Essex, England. Therefore, the county is **Essex**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What 1876 battle featured the Other Magpie?",
+        "right_answer": "Battle of the Rosebud",
+        "model_output": "Based on the provided text, the 1876 battle that featured the Other Magpie was the **Battle of the Rosebud** (also known as the Battle of Rosebud Creek).",
+        "extracted_output": "Based on the provided text, the 1876 battle that featured the Other Magpie was the **Battle of the Rosebud** (also known as the Battle of Rosebud Creek).",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Liaocheng and Shayang County are both located in which country?",
+        "right_answer": "China",
+        "model_output": "Liaocheng and Shayang County are both located in China.",
+        "extracted_output": "Liaocheng and Shayang County are both located in China.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which rugby league team which Rory Kostjasyn played for is based in Melbourne, Victoria?",
+        "right_answer": "Melbourne Storm",
+        "model_output": "Based on the provided text, the rugby league team that Rory Kostjasyn played for and is based in Melbourne, Victoria is the **Melbourne Storm**.",
+        "extracted_output": "Based on the provided text, the rugby league team that Rory Kostjasyn played for and is based in Melbourne, Victoria is the **Melbourne Storm**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The King who opened Newcastle Civic Center in 1968 was born in what year?",
+        "right_answer": "1903",
+        "model_output": "The King who opened Newcastle Civic Centre in 1968 was Olav V. He was born in 1903.",
+        "extracted_output": "The King who opened Newcastle Civic Centre in 1968 was Olav V. He was born in 1903.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Loughborough Students' Union serves the students at what public research university that has been a university since 1966, but the institution dates back to 1909?",
+        "right_answer": "Loughborough University",
+        "model_output": "Based on the provided text, Loughborough Students' Union serves students at Loughborough University.",
+        "extracted_output": "Based on the provided text, Loughborough Students' Union serves students at Loughborough University.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Howard Van Doren Shaw was the designer of which 1917 Progressive Era community? ",
+        "right_answer": "Marktown",
+        "model_output": "Based on the provided text, Howard Van Doren Shaw designed **Marktown**, the planned worker community in Northwest Indiana built in 1917.",
+        "extracted_output": "Based on the provided text, Howard Van Doren Shaw designed **Marktown**, the planned worker community in Northwest Indiana built in 1917.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "who is a British physicist  and also a  British government's chief scientific adviser",
+        "right_answer": "Frederick Alexander",
+        "model_output": "Based on the provided text, the British physicist who also served as a British government's chief scientific adviser is **Frederick Alexander Lindemann, 1st Viscount Cherwell**.",
+        "extracted_output": "Based on the provided text, the British physicist who also served as a British government's chief scientific adviser is **Frederick Alexander Lindemann, 1st Viscount Cherwell**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What was the island, on which Marinelli Glacier is located, formerly known as?",
+        "right_answer": "Isla de Xativa",
+        "model_output": "Based on the provided text, the island on which Marinelli Glacier is located is formerly known as **Isla de Xativa**.",
+        "extracted_output": "Based on the provided text, the island on which Marinelli Glacier is located is formerly known as **Isla de Xativa**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The creator of \"Wallace and Gromit\" also created what animation comedy that matched animated zoo animals with a soundtrack of people talking about their homes? ",
+        "right_answer": "Creature Comforts",
+        "model_output": "The creator of \"Wallace and Gromit,\" Nick Park, also created the animation comedy **\"Creature Comforts\"**, which matched animated zoo animals with a soundtrack of people talking about their homes.",
+        "extracted_output": "The creator of \"Wallace and Gromit,\" Nick Park, also created the animation comedy **\"Creature Comforts\"**, which matched animated zoo animals with a soundtrack of people talking about their homes.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What items are used to play both Lapta and Rounders?",
+        "right_answer": "bat and ball",
+        "model_output": "Based on the provided text, both Lapta and Rounders are described as bat-and-ball games. Therefore, the items used to play both are a **bat** and a **ball**.",
+        "extracted_output": "Based on the provided text, both Lapta and Rounders are described as bat-and-ball games. Therefore, the items used to play both are a **bat** and a **ball**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which member of the boy group Shinee released their first studio album \"She is\"?",
+        "right_answer": "Jonghyun",
+        "model_output": "Based on the context provided, the member of Shinee who released the first studio album \"She Is\" is Jonghyun.",
+        "extracted_output": "Based on the context provided, the member of Shinee who released the first studio album \"She Is\" is Jonghyun.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "How many different schools does the university, in which Andrew J. Elliot is a professor of psychology, have?",
+        "right_answer": "six",
+        "model_output": "Based on the text provided, the University of Rochester has six schools.\n\nAnswer: 6",
+        "extracted_output": "Based on the text provided, the University of Rochester has six schools.\n\nAnswer: 6",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which of these universities, Northwestern University or Johns Hopkins University, have a campus outside of the United States territories?",
+        "right_answer": "with other campuses located in Chicago and Doha, Qatar",
+        "model_output": "Northwestern University has a campus outside of the United States territories, specifically in Doha, Qatar. Johns Hopkins University does not have a campus outside of U.S. territories mentioned in the provided context.\n\nAnswer: Northwestern University",
+        "extracted_output": "Northwestern University has a campus outside of the United States territories, specifically in Doha, Qatar. Johns Hopkins University does not have a campus outside of U.S. territories mentioned in the provided context.\n\nAnswer: Northwestern University",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which band formed first, Awolnation or Foo Fighters?",
+        "right_answer": "Foo Fighters",
+        "model_output": "Foo Fighters formed in 1994, while Awolnation formed later, with their first EP released in 2010. Therefore, Foo Fighters formed first.",
+        "extracted_output": "Foo Fighters formed in 1994, while Awolnation formed later, with their first EP released in 2010. Therefore, Foo Fighters formed first.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Are Fabián Bielinsky and Nelson Pereira dos Santos both directors?",
+        "right_answer": "yes",
+        "model_output": "Based on the provided text, yes, both Fabián Bielinsky and Nelson Pereira dos Santos are directors.\n\nThe text states: \"Fabián Bielinsky (3 February 1959 – 28 June 2006) was an Argentine film director\" and \"Nelson Pereira dos Santos (born 22 October 1928) is a Brazilian film director.\"",
+        "extracted_output": "Based on the provided text, yes, both Fabián Bielinsky and Nelson Pereira dos Santos are directors.\n\nThe text states: \"Fabián Bielinsky (3 February 1959 – 28 June 2006) was an Argentine film director\" and \"Nelson Pereira dos Santos (born 22 October 1928) is a Brazilian film director.\"",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Flower Alley was bred by the trainer who was killed at what Fayette County, Kentucky airport?",
+        "right_answer": "Blue Grass Airport",
+        "model_output": "Based on the context provided, Flower Alley was bred by George Brunacini, who was killed in the crash of Comair Flight 5191 at **Blue Grass Airport** in Lexington, Kentucky. Blue Grass Airport is located in Fayette County, Kentucky.\n\nAnswer: Blue Grass Airport",
+        "extracted_output": "Based on the context provided, Flower Alley was bred by George Brunacini, who was killed in the crash of Comair Flight 5191 at **Blue Grass Airport** in Lexington, Kentucky. Blue Grass Airport is located in Fayette County, Kentucky.\n\nAnswer: Blue Grass Airport",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The 53rd National Hockey League All-Star Game took place at the indoor arena that was completed in what year?",
+        "right_answer": "1998",
+        "model_output": "The 53rd National Hockey League All-Star Game took place at the Office Depot Center in Sunrise, Florida. According to the context, the BB&T Center (previously known as the Office Depot Center) was completed in 1998.\n\nAnswer: 1998",
+        "extracted_output": "The 53rd National Hockey League All-Star Game took place at the Office Depot Center in Sunrise, Florida. According to the context, the BB&T Center (previously known as the Office Depot Center) was completed in 1998.\n\nAnswer: 1998",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "When was the father of the professional ice hockey player with the middle name \"Fosgaard\" born?",
+        "right_answer": "June 13, 1960",
+        "model_output": "The professional ice hockey player with the middle name \"Fosgaard\" is Lars Fosgaard Eller. His father is Olaf Eller, who was born on June 13, 1960.",
+        "extracted_output": "The professional ice hockey player with the middle name \"Fosgaard\" is Lars Fosgaard Eller. His father is Olaf Eller, who was born on June 13, 1960.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which university is a private research university, University of California, Berkeley or Brown University?",
+        "right_answer": "Brown University",
+        "model_output": "Based on the provided context, Brown University is a private research university. The University of California, Berkeley is a public research university.\n\n**Answer:** Brown University",
+        "extracted_output": "Based on the provided context, Brown University is a private research university. The University of California, Berkeley is a public research university.\n\n**Answer:** Brown University",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What actor replaced the Welch actor born in 1978 who played Robin Hood in the first season of \"Once upon a Time\"?",
+        "right_answer": "Sean Maguire",
+        "model_output": "Based on the provided text, the Welsh actor born in 1978 who played Robin Hood in the first season of \"Once Upon a Time\" is Tom Ellis. The text states that he was replaced by Sean Maguire.\n\nAnswer: Sean Maguire",
+        "extracted_output": "Based on the provided text, the Welsh actor born in 1978 who played Robin Hood in the first season of \"Once Upon a Time\" is Tom Ellis. The text states that he was replaced by Sean Maguire.\n\nAnswer: Sean Maguire",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Where was the first governor after the The Missouri Compromise from?",
+        "right_answer": "Bath, Maine",
+        "model_output": "Based on the provided text, the first governor after the Missouri Compromise was from **Maine**.\n\nThe text states that the Missouri Compromise was passed on May 8, 1820, and that the 1820 Maine gubernatorial election took place on April 3, 1820, resulting in the virtually unanimous election of William King as the first governor of Maine.",
+        "extracted_output": "Based on the provided text, the first governor after the Missouri Compromise was from **Maine**.\n\nThe text states that the Missouri Compromise was passed on May 8, 1820, and that the 1820 Maine gubernatorial election took place on April 3, 1820, resulting in the virtually unanimous election of William King as the first governor of Maine.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who did Muhummad Ali fight next, in Houston, after the so-called Fight of the Century with Joe Frazier?",
+        "right_answer": "Jimmy Ellis",
+        "model_output": "Based on the context provided, Muhammad Ali fought Jimmy Ellis next in Houston after the Fight of the Century with Joe Frazier. The bout took place at the Astrodome on July 26, 1971, and Ali won by technical knockout in the twelfth round.",
+        "extracted_output": "Based on the context provided, Muhammad Ali fought Jimmy Ellis next in Houston after the Fight of the Century with Joe Frazier. The bout took place at the Astrodome on July 26, 1971, and Ali won by technical knockout in the twelfth round.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In what year was the Sayrevill, New Jersey rock band that Frankie LaRocka played drums for formed?",
+        "right_answer": "1983",
+        "model_output": "First, I need to identify the Sayreville, New Jersey rock band that Frankie LaRocka played drums for. From the context, Frankie LaRocka played drums with Bon Jovi at various stages. Bon Jovi is described as an American rock band from Sayreville, New Jersey, formed in 1983.\n\nSo, the answer is 1983.",
+        "extracted_output": "First, I need to identify the Sayreville, New Jersey rock band that Frankie LaRocka played drums for. From the context, Frankie LaRocka played drums with Bon Jovi at various stages. Bon Jovi is described as an American rock band from Sayreville, New Jersey, formed in 1983.\n\nSo, the answer is 1983.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Grown-Ups starred the actor who was best known for which role on  \"'Allo 'Allo!\"?",
+        "right_answer": "Captain Hans Geering",
+        "model_output": "Based on the context provided, the actor from *Grown-Ups* who is best known for a role on *'Allo 'Allo!* is Sam Kelly. He is best known for playing Captain Hans Geering on *'Allo 'Allo!*.\n\n**Answer:** Captain Hans Geering",
+        "extracted_output": "Based on the context provided, the actor from *Grown-Ups* who is best known for a role on *'Allo 'Allo!* is Sam Kelly. He is best known for playing Captain Hans Geering on *'Allo 'Allo!*.\n\n**Answer:** Captain Hans Geering",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In what european city is a location of the college from which the woman known as Comic Book Girl 19 received her degree?",
+        "right_answer": "Lacoste, France",
+        "model_output": "Based on the provided text, the woman known as Comic Book Girl 19 (Danika Lee Massey) received her degree from the Savannah College of Art and Design (SCAD). The text states SCAD has locations in Savannah, Georgia; Atlanta, Georgia; Hong Kong; and **Lacoste, France**.\n\nTherefore, the European city is **Lacoste**.",
+        "extracted_output": "Based on the provided text, the woman known as Comic Book Girl 19 (Danika Lee Massey) received her degree from the Savannah College of Art and Design (SCAD). The text states SCAD has locations in Savannah, Georgia; Atlanta, Georgia; Hong Kong; and **Lacoste, France**.\n\nTherefore, the European city is **Lacoste**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "During what war were the Russia-United Kingdom relations in a state of rivalry after the abdication of Emperor Nicholas II? ",
+        "right_answer": "the Cold War (1947–91)",
+        "model_output": "Based on the provided text, the Russia-United Kingdom relations were in a state of rivalry during the **Cold War** after the abdication of Emperor Nicholas II. The text states they were \"at sword's point during the Cold War (1947–91),\" which occurred long after Nicholas II's abdication in 1917.",
+        "extracted_output": "Based on the provided text, the Russia-United Kingdom relations were in a state of rivalry during the **Cold War** after the abdication of Emperor Nicholas II. The text states they were \"at sword's point during the Cold War (1947–91),\" which occurred long after Nicholas II's abdication in 1917.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Are Hungry Hungry Hippos and Parcheesi both published by Parker Brothers?",
+        "right_answer": "no",
+        "model_output": "Based on the provided text, **no**, both games were not published by Parker Brothers.\n\n- **Hungry Hungry Hippos** was produced by Hasbro under the brand of its subsidiary, **Milton Bradley**.\n- **Parcheesi** was published by **Parker Brothers** and Winning Moves.\n\nTherefore, only Parcheesi was published by Parker Brothers.",
+        "extracted_output": "Based on the provided text, **no**, both games were not published by Parker Brothers.\n\n- **Hungry Hungry Hippos** was produced by Hasbro under the brand of its subsidiary, **Milton Bradley**.\n- **Parcheesi** was published by **Parker Brothers** and Winning Moves.\n\nTherefore, only Parcheesi was published by Parker Brothers.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Between Death in the Afternoon and Hennchata, whose inventor has more literary fame?",
+        "right_answer": "Death in the Afternoon",
+        "model_output": "Ernest Hemingway, the inventor of Death in the Afternoon, has far more literary fame than the inventor of the Hennchata, who is an unnamed restaurant owner in San Jose, California. Hemingway is a globally renowned author and Nobel laureate, while the Hennchata's creator has no notable literary reputation.\n\nAnswer: Death in the Afternoon",
+        "extracted_output": "Ernest Hemingway, the inventor of Death in the Afternoon, has far more literary fame than the inventor of the Hennchata, who is an unnamed restaurant owner in San Jose, California. Hemingway is a globally renowned author and Nobel laureate, while the Hennchata's creator has no notable literary reputation.\n\nAnswer: Death in the Afternoon",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Kam Heskin plays Paige Morgan in a 2004 film directed by who?",
+        "right_answer": "Martha Coolidge",
+        "model_output": "Based on the provided text, Kam Heskin plays Paige Morgan in the 2006 film *The Prince and Me 2: The Royal Wedding*, not a 2004 film. The 2004 film *The Prince and Me* starred Julia Stiles as Paige Morgan and was directed by Martha Coolidge.\n\nTherefore, the answer to the question as asked is: **Martha Coolidge**.",
+        "extracted_output": "Based on the provided text, Kam Heskin plays Paige Morgan in the 2006 film *The Prince and Me 2: The Royal Wedding*, not a 2004 film. The 2004 film *The Prince and Me* starred Julia Stiles as Paige Morgan and was directed by Martha Coolidge.\n\nTherefore, the answer to the question as asked is: **Martha Coolidge**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The driver know for doing backflips off his car lost to which driver in the 2009 NASCAR Nationwide Series?",
+        "right_answer": "Kyle Busch",
+        "model_output": "Based on the provided text, the driver known for doing backflips off his car is Carl Edwards. The text states that in the 2009 NASCAR Nationwide Series, Kyle Busch was the season champion, finishing 210 points clear of Carl Edwards.\n\nTherefore, the answer is **Kyle Busch**.",
+        "extracted_output": "Based on the provided text, the driver known for doing backflips off his car is Carl Edwards. The text states that in the 2009 NASCAR Nationwide Series, Kyle Busch was the season champion, finishing 210 points clear of Carl Edwards.\n\nTherefore, the answer is **Kyle Busch**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which restaurant chain's headquarters is further north, Pizza Inn or Papa Gino's?",
+        "right_answer": "Papa Gino's",
+        "model_output": "To determine which headquarters is further north, we compare the locations:\n\n- **Pizza Inn** is based in The Colony, Texas, a suburb of Dallas.  \n- **Papa Gino’s** is based in Dedham, Massachusetts, near Boston.\n\nMassachusetts is significantly farther north than Texas.\n\n**Answer:** Papa Gino’s",
+        "extracted_output": "To determine which headquarters is further north, we compare the locations:\n\n- **Pizza Inn** is based in The Colony, Texas, a suburb of Dallas.  \n- **Papa Gino’s** is based in Dedham, Massachusetts, near Boston.\n\nMassachusetts is significantly farther north than Texas.\n\n**Answer:** Papa Gino’s",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "whats the famous bavagheet by arun date?",
+        "right_answer": "Shukratara",
+        "model_output": "Based on the context provided, the famous Bhavageet by Arun Date is **\"Shukratara\"**. The text states that this song was adjudged as \"song of the month\" by a Mumbai Radio Station in 1962 and remains one of the most popular songs in contemporary Marathi culture.",
+        "extracted_output": "Based on the context provided, the famous Bhavageet by Arun Date is **\"Shukratara\"**. The text states that this song was adjudged as \"song of the month\" by a Mumbai Radio Station in 1962 and remains one of the most popular songs in contemporary Marathi culture.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is the subsidiary of the record company who released \"Love Incredible?\"",
+        "right_answer": "Vivendi S.A.",
+        "model_output": "Based on the text, \"Love Incredible\" was released through Interscope and Mad Love. The text states that Interscope Records is an imprint of Interscope Geffen A&M Records, and its parent company is Universal Music Group. However, the question asks for the subsidiary of the record company that released the song.\n\nThe record company that released \"Love Incredible\" is Interscope Records. The text says Interscope is \"An imprint of Interscope Geffen A&M Records,\" meaning Interscope is a subsidiary of Interscope Geffen A&M Records.\n\nTherefore, the subsidiary of the record company that released \"Love Incredible\" is **Interscope Records**.",
+        "extracted_output": "Based on the text, \"Love Incredible\" was released through Interscope and Mad Love. The text states that Interscope Records is an imprint of Interscope Geffen A&M Records, and its parent company is Universal Music Group. However, the question asks for the subsidiary of the record company that released the song.\n\nThe record company that released \"Love Incredible\" is Interscope Records. The text says Interscope is \"An imprint of Interscope Geffen A&M Records,\" meaning Interscope is a subsidiary of Interscope Geffen A&M Records.\n\nTherefore, the subsidiary of the record company that released \"Love Incredible\" is **Interscope Records**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What other jobs did the actress Olivia Munn from Mortdecai have?",
+        "right_answer": "model",
+        "model_output": "Based on the provided text, Olivia Munn is an actress and model. The text also lists her other film roles, which include:\n\n*   **Freeloaders**\n*   **Office Christmas Party**\n*   **Deliver Us from Evil**\n*   **The Lego Ninjago Movie** (voice role)\n*   **The Babymakers**\n*   **Ride Along 2**\n*   **Mortdecai**",
+        "extracted_output": "Based on the provided text, Olivia Munn is an actress and model. The text also lists her other film roles, which include:\n\n*   **Freeloaders**\n*   **Office Christmas Party**\n*   **Deliver Us from Evil**\n*   **The Lego Ninjago Movie** (voice role)\n*   **The Babymakers**\n*   **Ride Along 2**\n*   **Mortdecai**",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is the date of birth of the English inventor that developed the Richard Hornsby & Sons oil engine? ",
+        "right_answer": "28 January 1864",
+        "model_output": "Based on the provided text, the English inventor who developed the oil engine for Richard Hornsby & Sons was Herbert Akroyd-Stuart. His date of birth is given as **28 January 1864**.",
+        "extracted_output": "Based on the provided text, the English inventor who developed the oil engine for Richard Hornsby & Sons was Herbert Akroyd-Stuart. His date of birth is given as **28 January 1864**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The Rome Protocols were signed by three Prime Ministers one of which was assassinated as part of what?",
+        "right_answer": "a failed coup attempt",
+        "model_output": "Based on the text provided, the Prime Minister who was assassinated was Engelbert Dollfuss, and he was assassinated as part of a **failed coup attempt by Nazi agents**.",
+        "extracted_output": "Based on the text provided, the Prime Minister who was assassinated was Engelbert Dollfuss, and he was assassinated as part of a **failed coup attempt by Nazi agents**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is represented on the cover art of the studio album that includes the song \"Speed of Sound\"?",
+        "right_answer": "Baudot code",
+        "model_output": "Based on the context provided, the studio album that includes the song \"Speed of Sound\" is *X&Y* by Coldplay. The cover art of *X&Y* is described as \"a combination of colours and blocks, which is a representation of the Baudot code.\"\n\n**Answer:** A combination of colours and blocks representing the Baudot code.",
+        "extracted_output": "Based on the context provided, the studio album that includes the song \"Speed of Sound\" is *X&Y* by Coldplay. The cover art of *X&Y* is described as \"a combination of colours and blocks, which is a representation of the Baudot code.\"\n\n**Answer:** A combination of colours and blocks representing the Baudot code.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which railway is a part of Summerseat and also runs between Heywood and Rawtenstall?",
+        "right_answer": "East Lancashire Railway",
+        "model_output": "Based on the provided text, the railway that is a part of Summerseat and also runs between Heywood and Rawtenstall is the **East Lancashire Railway**.",
+        "extracted_output": "Based on the provided text, the railway that is a part of Summerseat and also runs between Heywood and Rawtenstall is the **East Lancashire Railway**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which of Jonny Craig and Pete Doherty has been a member of more bands ?",
+        "right_answer": "Jonny\" Craig",
+        "model_output": "Let’s count the bands each has been a member of based on the provided text.\n\n**Jonny Craig** is listed as having been the lead vocalist for:  \n- Dance Gavin Dance  \n- Emarosa  \n- Ghost Runner on Third  \n- Slaves  \n- westerHALTS  \n- Isles & Glaciers (supergroup)  \n\nThat’s **6 bands**.\n\n**Pete Doherty** is listed as:  \n- Co-frontman of The Libertines  \n- Member of Babyshambles  \n- Member of Peter Doherty and the Puta Madres  \n\nThat’s **3 bands**.\n\n**Answer:** Jonny Craig has been a member of more bands.",
+        "extracted_output": "Let’s count the bands each has been a member of based on the provided text.\n\n**Jonny Craig** is listed as having been the lead vocalist for:  \n- Dance Gavin Dance  \n- Emarosa  \n- Ghost Runner on Third  \n- Slaves  \n- westerHALTS  \n- Isles & Glaciers (supergroup)  \n\nThat’s **6 bands**.\n\n**Pete Doherty** is listed as:  \n- Co-frontman of The Libertines  \n- Member of Babyshambles  \n- Member of Peter Doherty and the Puta Madres  \n\nThat’s **3 bands**.\n\n**Answer:** Jonny Craig has been a member of more bands.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which professional tennis player was born first, Lucie Hradecká or Raffaella Reggi?",
+        "right_answer": "Raffaella Reggi",
+        "model_output": "Raffaella Reggi was born on 27 November 1965, while Lucie Hradecká was born on 21 May 1985. Therefore, Raffaella Reggi was born first.",
+        "extracted_output": "Raffaella Reggi was born on 27 November 1965, while Lucie Hradecká was born on 21 May 1985. Therefore, Raffaella Reggi was born first.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Are both Duke Energy and Affiliated Managers Group based in Massachusetts?",
+        "right_answer": "no",
+        "model_output": "Based solely on the provided text, the answer is no.\n\nThe text states that Duke Energy is headquartered in Charlotte, North Carolina, and that Affiliated Managers Group Inc. is headquartered in Massachusetts.",
+        "extracted_output": "Based solely on the provided text, the answer is no.\n\nThe text states that Duke Energy is headquartered in Charlotte, North Carolina, and that Affiliated Managers Group Inc. is headquartered in Massachusetts.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The English chef known for his back-to-basics philosphy has a sister named what?",
+        "right_answer": "Sophy",
+        "model_output": "The English chef known for his back-to-basics philosophy is Hugh Fearnley-Whittingstall. His sister is Sophy.",
+        "extracted_output": "The English chef known for his back-to-basics philosophy is Hugh Fearnley-Whittingstall. His sister is Sophy.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Corn Ranch is a spaceport where test flights are carried out by a company headquartered in what state?",
+        "right_answer": "Washington",
+        "model_output": "Based on the provided text, Blue Origin is headquartered in Kent, Washington. Therefore, the answer is Washington.",
+        "extracted_output": "Based on the provided text, Blue Origin is headquartered in Kent, Washington. Therefore, the answer is Washington.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which American politician was the 61st Governor of Maryland and had help on his first campaign in 1998 from Richard Burton?",
+        "right_answer": "Martin O'Malley",
+        "model_output": "Based on the provided text, the American politician who was the 61st Governor of Maryland and had help on his first campaign in 1998 from Richard Burton is **Martin O'Malley**.",
+        "extracted_output": "Based on the provided text, the American politician who was the 61st Governor of Maryland and had help on his first campaign in 1998 from Richard Burton is **Martin O'Malley**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "When was the Western Germanic language spoken from which the small settlement situated on the river Leda opposite Leer derives its name?",
+        "right_answer": "between the 8th and 16th centuries",
+        "model_output": "Based on the text, the small settlement opposite Leer is Kloster Muhde, and its name derives from the Old Frisian word \"mutha\" meaning \"(river) mouth\".  \n\nOld Frisian was spoken between the **8th and 16th centuries**.",
+        "extracted_output": "Based on the text, the small settlement opposite Leer is Kloster Muhde, and its name derives from the Old Frisian word \"mutha\" meaning \"(river) mouth\".  \n\nOld Frisian was spoken between the **8th and 16th centuries**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Jaclyn Stapp is married to the former frontman of a band that disbanded in what year?",
+        "right_answer": "2004",
+        "model_output": "Based on the provided text, Jaclyn Stapp is married to Scott Stapp, the former frontman of Creed. The text states that Creed disbanded in 2004.\n\nAnswer: 2004",
+        "extracted_output": "Based on the provided text, Jaclyn Stapp is married to Scott Stapp, the former frontman of Creed. The text states that Creed disbanded in 2004.\n\nAnswer: 2004",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "\"Horrible Bosses\" is written by a writer in which career?",
+        "right_answer": "comedy",
+        "model_output": "Based on the context provided, \"Horrible Bosses\" is written by Michael Markowitz, John Francis Daley, and Jonathan Goldstein. The question asks for the career of one of these writers. Michael Markowitz is described as a \"writer, producer, and actor,\" while Jonathan Goldstein is described as an \"American screenwriter, television writer/producer, and film director.\"\n\nThe most direct and encompassing answer from the text is that the writer is in the **screenwriting** or **writing** career. Specifically, Michael Markowitz is a \"writer, producer, and actor,\" and Jonathan Goldstein is a \"screenwriter, television writer/producer, and film director.\"\n\n**Answer:** writing (or screenwriting)",
+        "extracted_output": "Based on the context provided, \"Horrible Bosses\" is written by Michael Markowitz, John Francis Daley, and Jonathan Goldstein. The question asks for the career of one of these writers. Michael Markowitz is described as a \"writer, producer, and actor,\" while Jonathan Goldstein is described as an \"American screenwriter, television writer/producer, and film director.\"\n\nThe most direct and encompassing answer from the text is that the writer is in the **screenwriting** or **writing** career. Specifically, Michael Markowitz is a \"writer, producer, and actor,\" and Jonathan Goldstein is a \"screenwriter, television writer/producer, and film director.\"\n\n**Answer:** writing (or screenwriting)",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Woman's Era and Naj are what kind of magazines?",
+        "right_answer": "fortnightly women interest magazine",
+        "model_output": "Based on the provided text, Woman's Era is a \"fortnightly women interest magazine\" and Naj is a \"Polish language fortnightly lifestyle and women's magazine\". Therefore, they are both **fortnightly women's magazines** (or **fortnightly lifestyle and women's magazines**).",
+        "extracted_output": "Based on the provided text, Woman's Era is a \"fortnightly women interest magazine\" and Naj is a \"Polish language fortnightly lifestyle and women's magazine\". Therefore, they are both **fortnightly women's magazines** (or **fortnightly lifestyle and women's magazines**).",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Chien-Shiung Wu's expertise in experimental physics evoked comparisons to a scientist who passed away in which year ?",
+        "right_answer": "1934",
+        "model_output": "Based on the provided text, Chien-Shiung Wu's expertise in experimental physics evoked comparisons to Marie Curie. The context states that Marie Curie passed away on 4 July 1934.\n\nAnswer: 1934",
+        "extracted_output": "Based on the provided text, Chien-Shiung Wu's expertise in experimental physics evoked comparisons to Marie Curie. The context states that Marie Curie passed away on 4 July 1934.\n\nAnswer: 1934",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The Battle of Cambrai took place during a series of offensives that ended on what date?",
+        "right_answer": "11 November 1918",
+        "model_output": "Based on the context provided, the Battle of Cambrai (1918) took place during the Hundred Days Offensive, which ended on **11 November 1918**.",
+        "extracted_output": "Based on the context provided, the Battle of Cambrai (1918) took place during the Hundred Days Offensive, which ended on **11 November 1918**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The man known as the voice of \"Elgar\" voices the English character in what Manga inspired by Keitaro Arima?",
+        "right_answer": "Love Hina",
+        "model_output": "Let’s break this down step by step.\n\n1. **The man known as the voice of \"Elgar\"** – This refers to **Derek Stephen Prince**, who voiced Elgar in *Power Rangers Turbo* and *Power Rangers in Space*.\n\n2. **He voices the English character in what Manga inspired by Keitaro Arima?** – Derek Stephen Prince is the English voice actor for **Keitarō Urashima** in *Love Hina*. The character Keitarō Urashima’s name is inspired by Keitarō Arima.\n\n3. The question asks for the **manga** (not the anime) that was inspired by Keitaro Arima, and in which Derek Stephen Prince voices the English character. That manga is **Love Hina**.\n\n**Answer:** Love Hina",
+        "extracted_output": "Let’s break this down step by step.\n\n1. **The man known as the voice of \"Elgar\"** – This refers to **Derek Stephen Prince**, who voiced Elgar in *Power Rangers Turbo* and *Power Rangers in Space*.\n\n2. **He voices the English character in what Manga inspired by Keitaro Arima?** – Derek Stephen Prince is the English voice actor for **Keitarō Urashima** in *Love Hina*. The character Keitarō Urashima’s name is inspired by Keitarō Arima.\n\n3. The question asks for the **manga** (not the anime) that was inspired by Keitaro Arima, and in which Derek Stephen Prince voices the English character. That manga is **Love Hina**.\n\n**Answer:** Love Hina",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What building is opposite the ceremonial meeting place of the Accession Council in the United Kingdom?",
+        "right_answer": "Mark Masons' Hall",
+        "model_output": "Based on the provided text, the ceremonial meeting place of the Accession Council in the United Kingdom is St James's Palace. The text states that Mark Masons' Hall is located opposite St James's Palace.\n\nTherefore, the building opposite the ceremonial meeting place of the Accession Council is **Mark Masons' Hall**.",
+        "extracted_output": "Based on the provided text, the ceremonial meeting place of the Accession Council in the United Kingdom is St James's Palace. The text states that Mark Masons' Hall is located opposite St James's Palace.\n\nTherefore, the building opposite the ceremonial meeting place of the Accession Council is **Mark Masons' Hall**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who wrote the book that inspired the name of the CD/DVD \"Here at the End of All Things\"?",
+        "right_answer": "J. R. R. Tolkien",
+        "model_output": "Based on the context provided, the title \"Here At The End Of All Things\" comes from a quote from the book \"The Lord of the Rings: The Return of the King\" by J. R. R. Tolkien.\n\nAnswer: J. R. R. Tolkien",
+        "extracted_output": "Based on the context provided, the title \"Here At The End Of All Things\" comes from a quote from the book \"The Lord of the Rings: The Return of the King\" by J. R. R. Tolkien.\n\nAnswer: J. R. R. Tolkien",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What band did Gator Country guitarist that co-wrote Bloody Reunion come from?",
+        "right_answer": "Molly Hatchet",
+        "model_output": "Based on the context provided, the guitarist who co-wrote \"Bloody Reunion\" is Duane Roland. The band he came from before joining Gator Country was **Molly Hatchet**.",
+        "extracted_output": "Based on the context provided, the guitarist who co-wrote \"Bloody Reunion\" is Duane Roland. The band he came from before joining Gator Country was **Molly Hatchet**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Mundawar is a city 140km from which State capital of Rajasthan?",
+        "right_answer": "Jaipur",
+        "model_output": "Based on the text provided, Mundawar is 140 km from the State capital of Rajasthan, which is **Jaipur**.",
+        "extracted_output": "Based on the text provided, Mundawar is 140 km from the State capital of Rajasthan, which is **Jaipur**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In what state did this band form that is an American metalcore band, founded in mid-2009, and whose lead vocalist was Jerry Roush?",
+        "right_answer": "California",
+        "model_output": "Based on the context, the band that is an American metalcore band, founded in mid-2009, and whose lead vocalist was Jerry Roush is **Of Mice & Men**. The context states they are from Orange County, California.\n\nTherefore, the state is **California**.",
+        "extracted_output": "Based on the context, the band that is an American metalcore band, founded in mid-2009, and whose lead vocalist was Jerry Roush is **Of Mice & Men**. The context states they are from Orange County, California.\n\nTherefore, the state is **California**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is the given name of the character depicted as Juliet Hulme in Heavenly Creatures?",
+        "right_answer": "Anne Perry",
+        "model_output": "Based on the context provided, the character depicted as Juliet Hulme in *Heavenly Creatures* is played by Kate Winslet. However, the question asks for the **given name** of the character, not the actress.\n\nThe character's given name is **Juliet**.",
+        "extracted_output": "Based on the context provided, the character depicted as Juliet Hulme in *Heavenly Creatures* is played by Kate Winslet. However, the question asks for the **given name** of the character, not the actress.\n\nThe character's given name is **Juliet**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "At what height does State Route 160 start?",
+        "right_answer": "4145 ft",
+        "model_output": "Based on the context provided, State Route 160 starts at the Kentucky state line on top of Black Mountain. The text states that Black Mountain has a summit elevation of **4,145 feet** above mean sea level. Since the highway begins at the top of this mountain, the starting height is **4,145 feet**.",
+        "extracted_output": "Based on the context provided, State Route 160 starts at the Kentucky state line on top of Black Mountain. The text states that Black Mountain has a summit elevation of **4,145 feet** above mean sea level. Since the highway begins at the top of this mountain, the starting height is **4,145 feet**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In what year was the university where Sergei Aleksandrovich Tokarev was a professor founded?",
+        "right_answer": "1755",
+        "model_output": "Based on the context provided, Sergei Aleksandrovich Tokarev was a professor at Moscow State University (MSU). The context states that MSU was founded on January 25, 1755.\n\nTherefore, the university was founded in **1755**.",
+        "extracted_output": "Based on the context provided, Sergei Aleksandrovich Tokarev was a professor at Moscow State University (MSU). The context states that MSU was founded on January 25, 1755.\n\nTherefore, the university was founded in **1755**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is the mononym of the Fillipino singer that released the album \"My Inspiration\"?",
+        "right_answer": "Charice",
+        "model_output": "Based on the text provided, the Filipino singer who released the album \"My Inspiration\" is Jake Zyrus, who performed under the mononym **Charice** at the time of the album's release.",
+        "extracted_output": "Based on the text provided, the Filipino singer who released the album \"My Inspiration\" is Jake Zyrus, who performed under the mononym **Charice** at the time of the album's release.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Stronger Together was used for the campaign comprised of the Vice Presidential candidate who was a Senator from what state?",
+        "right_answer": "Virginia",
+        "model_output": "Based on the text provided, Tim Kaine was the Vice Presidential candidate in 2016 and was a Senator from Virginia.\n\nAnswer: Virginia",
+        "extracted_output": "Based on the text provided, Tim Kaine was the Vice Presidential candidate in 2016 and was a Senator from Virginia.\n\nAnswer: Virginia",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "When was the  Argentine former footballer which  Dutch manager Ronald Koeman replaced in  2014–15 Southampton F.C. season born",
+        "right_answer": "2 March 1972",
+        "model_output": "Based on the provided text, the Argentine former footballer that Ronald Koeman replaced in the 2014–15 Southampton F.C. season was Mauricio Pochettino.\n\nThe text states: \"Mauricio Roberto Pochettino ... born 2 March 1972\".\n\n**Answer: 2 March 1972**",
+        "extracted_output": "Based on the provided text, the Argentine former footballer that Ronald Koeman replaced in the 2014–15 Southampton F.C. season was Mauricio Pochettino.\n\nThe text states: \"Mauricio Roberto Pochettino ... born 2 March 1972\".\n\n**Answer: 2 March 1972**",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Where was the original line of the railroad William Howard worked for?",
+        "right_answer": "the port of Baltimore west to Sandy Hook",
+        "model_output": "Based on the provided text, William Howard worked for the Baltimore and Ohio Railroad. The original line of the Baltimore and Ohio Railroad was from the port of Baltimore west to Sandy Hook, entirely within the state of Maryland.\n\n**Answer:** From the port of Baltimore west to Sandy Hook, Maryland.",
+        "extracted_output": "Based on the provided text, William Howard worked for the Baltimore and Ohio Railroad. The original line of the Baltimore and Ohio Railroad was from the port of Baltimore west to Sandy Hook, entirely within the state of Maryland.\n\n**Answer:** From the port of Baltimore west to Sandy Hook, Maryland.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Brigadier Stanley James Ledger Hill was attached to the command post of which senior British Army officer born on July 10, 1886?",
+        "right_answer": "Lord Gort",
+        "model_output": "Based on the provided text, Brigadier Stanley James Ledger Hill was attached to the command post of Field Marshal Lord Gort. The text states that Lord Gort was born on 10 July 1886.\n\n**Answer: Field Marshal Lord Gort**",
+        "extracted_output": "Based on the provided text, Brigadier Stanley James Ledger Hill was attached to the command post of Field Marshal Lord Gort. The text states that Lord Gort was born on 10 July 1886.\n\n**Answer: Field Marshal Lord Gort**",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is the name for plastic water-filled barriers that you might find along the MacArthur Road highway in Pennsylvania?",
+        "right_answer": "Jersey barrier",
+        "model_output": "Based on the context provided, the plastic water-filled barriers along MacArthur Road are called **Jersey barriers**.",
+        "extracted_output": "Based on the context provided, the plastic water-filled barriers along MacArthur Road are called **Jersey barriers**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which FC Barcelona signee was a contender for the Rookie of the Year Award when he played for the Timberwolves?",
+        "right_answer": "Ricard Rubio i Vives",
+        "model_output": "Based on the context provided, the FC Barcelona signee who was a contender for the Rookie of the Year Award when he played for the Timberwolves is **Ricky Rubio**.",
+        "extracted_output": "Based on the context provided, the FC Barcelona signee who was a contender for the Rookie of the Year Award when he played for the Timberwolves is **Ricky Rubio**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Jessica Jones is a television series created for Netflix, the second in the series of the shows that lead to \"The Defenders\" miniseries after what show released on Netflix earlier?",
+        "right_answer": "Daredevil",
+        "model_output": "Based on the context provided, the shows leading to \"The Defenders\" are listed in order. \"Jessica Jones\" is described as the second in the series, following the first show, which is \"Daredevil\".\n\nAnswer: Daredevil",
+        "extracted_output": "Based on the context provided, the shows leading to \"The Defenders\" are listed in order. \"Jessica Jones\" is described as the second in the series, following the first show, which is \"Daredevil\".\n\nAnswer: Daredevil",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The role of \"Celene\" in the film \"Walk All over Me\" was played by an actress that voices what role in the \"Starcraft 2\" triolgy?",
+        "right_answer": "Sarah Kerrigan",
+        "model_output": "Based on the provided text, Tricia Helfer played the role of \"Celene\" in the film \"Walk All Over Me.\" The text also states that Tricia Helfer is known for voicing Sarah Kerrigan, the Queen of Blades, in the \"Starcraft 2\" trilogy.\n\nAnswer: Sarah Kerrigan (the Queen of Blades)",
+        "extracted_output": "Based on the provided text, Tricia Helfer played the role of \"Celene\" in the film \"Walk All Over Me.\" The text also states that Tricia Helfer is known for voicing Sarah Kerrigan, the Queen of Blades, in the \"Starcraft 2\" trilogy.\n\nAnswer: Sarah Kerrigan (the Queen of Blades)",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",
+        "right_answer": "World War II",
+        "model_output": "Based on the text provided, the Livesey Hall War Memorial commemorates the fallen of World War I and World War II. The text states that World War II had over 60 million casualties.\n\n**Answer:** World War II",
+        "extracted_output": "Based on the text provided, the Livesey Hall War Memorial commemorates the fallen of World War I and World War II. The text states that World War II had over 60 million casualties.\n\n**Answer:** World War II",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The Ingerophrynus gollum is named after a character in a book that sold how many copies?",
+        "right_answer": "150 million copies",
+        "model_output": "Based on the text provided, the Ingerophrynus gollum is named after the character Gollum from *The Lord of the Rings*. The text states that *The Lord of the Rings* has sold over 150 million copies.\n\n**Answer:** over 150 million copies",
+        "extracted_output": "Based on the text provided, the Ingerophrynus gollum is named after the character Gollum from *The Lord of the Rings*. The text states that *The Lord of the Rings* has sold over 150 million copies.\n\n**Answer:** over 150 million copies",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In which year was the University where Joost Alois Businger is an emeritus professor established ?",
+        "right_answer": "1861",
+        "model_output": "Based on the provided text, Joost Alois Businger is an emeritus professor at the University of Washington. The text states that the University of Washington was established in 1861.\n\nAnswer: 1861",
+        "extracted_output": "Based on the provided text, Joost Alois Businger is an emeritus professor at the University of Washington. The text states that the University of Washington was established in 1861.\n\nAnswer: 1861",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The head of the Foreign Relations Department of the Rastriya Janashakti Party holds a degree that can be abbreviated MS, M.S., or ScM, in what field?",
+        "right_answer": "Engineering",
+        "model_output": "Based on the provided text, Hari Bahadur Basnet, the head of the Foreign Relations Department of the Rastriya Janashakti Party, holds a M.Sc. in **Engineering**.",
+        "extracted_output": "Based on the provided text, Hari Bahadur Basnet, the head of the Foreign Relations Department of the Rastriya Janashakti Party, holds a M.Sc. in **Engineering**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which type of character is featured by the P.L. Travers's third book and last novel in the \"Mary Poppins\" series?",
+        "right_answer": "fictional character",
+        "model_output": "Based on the provided context, the third book and last novel in the \"Mary Poppins\" series by P.L. Travers is *Mary Poppins Opens the Door*. The type of character featured in this book is the **magical English nanny**, Mary Poppins.",
+        "extracted_output": "Based on the provided context, the third book and last novel in the \"Mary Poppins\" series by P.L. Travers is *Mary Poppins Opens the Door*. The type of character featured in this book is the **magical English nanny**, Mary Poppins.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Are Darren Benjamin Shepherd and Rémi Lange both American?",
+        "right_answer": "no",
+        "model_output": "Based on the provided context, Darren Benjamin Shepherd is American (born in San Jose, CA), but Rémi Lange is French (born in Gennevilliers, France). Therefore, they are not both American.\n\nAnswer: No",
+        "extracted_output": "Based on the provided context, Darren Benjamin Shepherd is American (born in San Jose, CA), but Rémi Lange is French (born in Gennevilliers, France). Therefore, they are not both American.\n\nAnswer: No",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which character does this protagonist, who secretly loves and marries a member of the rival house, of William Shakespeare's tragedy that has a fictional character Benvolio slay?",
+        "right_answer": "Tybalt",
+        "model_output": "Based on the context provided, the protagonist who secretly loves and marries a member of the rival house in a Shakespearean tragedy featuring Benvolio is Romeo Montague. The question asks which character this protagonist slays. According to the text, Romeo slays Juliet's cousin, Tybalt, in a duel.\n\n**Answer: Tybalt**",
+        "extracted_output": "Based on the context provided, the protagonist who secretly loves and marries a member of the rival house in a Shakespearean tragedy featuring Benvolio is Romeo Montague. The question asks which character this protagonist slays. According to the text, Romeo slays Juliet's cousin, Tybalt, in a duel.\n\n**Answer: Tybalt**",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is the first name of Jack Benny Binion's father?",
+        "right_answer": "Lester",
+        "model_output": "Based on the provided text, Jack Benny Binion's father is Benny Binion. Therefore, the first name is **Benny**.",
+        "extracted_output": "Based on the provided text, Jack Benny Binion's father is Benny Binion. Therefore, the first name is **Benny**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The chicken is a type of dance pattern that is a change of pace of what dance?",
+        "right_answer": "the Twist",
+        "model_output": "Based on the provided text, the Chicken is a change of pace step while doing the **Twist**.",
+        "extracted_output": "Based on the provided text, the Chicken is a change of pace step while doing the **Twist**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?",
+        "right_answer": "Ronald Shusett",
+        "model_output": "Based on the provided text, the film that has a score composed by Jerry Goldsmith and an executive producer mentioned is **Innerspace**. The executive producer was **Steven Spielberg**.",
+        "extracted_output": "Based on the provided text, the film that has a score composed by Jerry Goldsmith and an executive producer mentioned is **Innerspace**. The executive producer was **Steven Spielberg**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who were the guns stolen from the HMS ship \"Marlin\" originally produced for?",
+        "right_answer": "British Army",
+        "model_output": "Based on the context provided, the guns stolen from HMS \"Marlin\" were Vickers machine guns. The text states that the Vickers machine gun was \"originally for the British Army.\"\n\n**Answer:** The British Army.",
+        "extracted_output": "Based on the context provided, the guns stolen from HMS \"Marlin\" were Vickers machine guns. The text states that the Vickers machine gun was \"originally for the British Army.\"\n\n**Answer:** The British Army.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What offence were opening batsman Khalid Latif and 5 other cricketers suspended for, in February 2017?",
+        "right_answer": "spot-fixing",
+        "model_output": "Based on the text provided, the six cricketers, including opening batsman Khalid Latif, were suspended for their involvement in **spot-fixing** during the 2017 Pakistan Super League.",
+        "extracted_output": "Based on the text provided, the six cricketers, including opening batsman Khalid Latif, were suspended for their involvement in **spot-fixing** during the 2017 Pakistan Super League.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Jun Ji-hyun rose to fame after her as a girl in a film that's title means what?",
+        "right_answer": "\"That Bizarre Girl\"",
+        "model_output": "Based on the context provided, Jun Ji-hyun rose to fame for her role as The Girl in the romantic comedy \"My Sassy Girl\" (2001). The context states that the Korean title literally means \"That Bizarre Girl.\"\n\nTherefore, the film's title means **\"That Bizarre Girl.\"**",
+        "extracted_output": "Based on the context provided, Jun Ji-hyun rose to fame for her role as The Girl in the romantic comedy \"My Sassy Girl\" (2001). The context states that the Korean title literally means \"That Bizarre Girl.\"\n\nTherefore, the film's title means **\"That Bizarre Girl.\"**",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who is the lead vocalist for Maroon 5's sixth studio album?",
+        "right_answer": "Adam Levine",
+        "model_output": "Based on the context provided, the lead vocalist for Maroon 5's sixth studio album is Adam Levine.",
+        "extracted_output": "Based on the context provided, the lead vocalist for Maroon 5's sixth studio album is Adam Levine.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Lollipop Chainsaw featured Juliet Starling, who was voiced by a Canadian-American actress who has done voice roles for what Teen Titans spinoff series?",
+        "right_answer": "Teen Titans Go!",
+        "model_output": "Based on the context provided, the Canadian-American actress who voiced Juliet Starling in *Lollipop Chainsaw* is Tara Strong. She has done voice roles for the *Teen Titans* spin-off series **Teen Titans Go!**",
+        "extracted_output": "Based on the context provided, the Canadian-American actress who voiced Juliet Starling in *Lollipop Chainsaw* is Tara Strong. She has done voice roles for the *Teen Titans* spin-off series **Teen Titans Go!**",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "David Huntsinger has worked with this gospel singer born in the month of July?",
+        "right_answer": "Larnelle Harris",
+        "model_output": "Based on the provided text, David Huntsinger has worked with Larnelle Harris, who was born on July 6, 1947.",
+        "extracted_output": "Based on the provided text, David Huntsinger has worked with Larnelle Harris, who was born on July 6, 1947.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The W. H. Shipman House is in what Hawaii county?",
+        "right_answer": "Hawaii County",
+        "model_output": "Based on the provided text, the W. H. Shipman House is located in Hilo, which is the county seat of **Hawaii County**.",
+        "extracted_output": "Based on the provided text, the W. H. Shipman House is located in Hilo, which is the county seat of **Hawaii County**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Are both Lygodium or Maxillaria a genus of orchids?",
+        "right_answer": "no",
+        "model_output": "Based on the provided text, **Lygodium** is not a genus of orchids; it is a genus of ferns. **Maxillaria** is a genus of orchids.\n\nTherefore, the answer is **no**.",
+        "extracted_output": "Based on the provided text, **Lygodium** is not a genus of orchids; it is a genus of ferns. **Maxillaria** is a genus of orchids.\n\nTherefore, the answer is **no**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which professional baseball player was born in 1984 and played as a rookie for the Los Angeles Dogers in 2007?",
+        "right_answer": "Matthew Ryan Kemp",
+        "model_output": "Based on the provided text, the professional baseball player born in 1984 who played as a rookie for the Los Angeles Dodgers in 2007 is **Matt Kemp**.",
+        "extracted_output": "Based on the provided text, the professional baseball player born in 1984 who played as a rookie for the Los Angeles Dodgers in 2007 is **Matt Kemp**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Eric Ambler and Carol Shields are both best Known for what profession?",
+        "right_answer": "author",
+        "model_output": "Based on the provided text, Eric Ambler is best known as an author of thrillers and spy novels, and Carol Shields is best known as a novelist and short story writer. Therefore, they are both best known for being **writers** (or authors).",
+        "extracted_output": "Based on the provided text, Eric Ambler is best known as an author of thrillers and spy novels, and Carol Shields is best known as a novelist and short story writer. Therefore, they are both best known for being **writers** (or authors).",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who played the crime boss considered the father of modern organized crime in the 1997 drama Hoodlum?",
+        "right_answer": "Andy García",
+        "model_output": "Based on the context provided, the crime boss considered the father of modern organized crime is Lucky Luciano. In the 1997 drama *Hoodlum*, Lucky Luciano was played by Andy García.\n\n**Answer: Andy García**",
+        "extracted_output": "Based on the context provided, the crime boss considered the father of modern organized crime is Lucky Luciano. In the 1997 drama *Hoodlum*, Lucky Luciano was played by Andy García.\n\n**Answer: Andy García**",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What team was led to victory in 1939 by a two-time All-American basketball player nicknamed \"Scat\"?",
+        "right_answer": "Oklahoma Sooners",
+        "model_output": "Based on the context provided, the player nicknamed \"Scat\" is James Carlos \"Jimmy\" McNatt. He was a two-time All-American basketball player for the Oklahoma Sooners and led his team to the first-ever NCAA Final Four in 1939.\n\n**Answer:** Oklahoma Sooners",
+        "extracted_output": "Based on the context provided, the player nicknamed \"Scat\" is James Carlos \"Jimmy\" McNatt. He was a two-time All-American basketball player for the Oklahoma Sooners and led his team to the first-ever NCAA Final Four in 1939.\n\n**Answer:** Oklahoma Sooners",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": " Keith Konrad Slettedahl appeared on which season of \"How I Met Your Mother\"?",
+        "right_answer": "first",
+        "model_output": "Based on the provided text, Keith Konrad Slettedahl appeared in the episode \"Best Prom Ever,\" which is the 20th episode of the first season of \"How I Met Your Mother.\"\n\nAnswer: Season 1",
+        "extracted_output": "Based on the provided text, Keith Konrad Slettedahl appeared in the episode \"Best Prom Ever,\" which is the 20th episode of the first season of \"How I Met Your Mother.\"\n\nAnswer: Season 1",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which Canadian heavy metal band is Safe  the second EP by ",
+        "right_answer": "Kittie",
+        "model_output": "Based on the provided text, Safe is the second EP by **Kittie**.",
+        "extracted_output": "Based on the provided text, Safe is the second EP by **Kittie**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "This expansion of the 2008 magazine article \"Is Google Making Us Stoopid?\" was a finalist for what award?",
+        "right_answer": "Pulitzer Prize",
+        "model_output": "Based on the context provided, the expansion of the 2008 magazine article \"Is Google Making Us Stoopid?\" is the book *The Shallows: What the Internet Is Doing to Our Brains*. The text states that this book was a finalist for the **2011 Pulitzer Prize in General Nonfiction**.",
+        "extracted_output": "Based on the context provided, the expansion of the 2008 magazine article \"Is Google Making Us Stoopid?\" is the book *The Shallows: What the Internet Is Doing to Our Brains*. The text states that this book was a finalist for the **2011 Pulitzer Prize in General Nonfiction**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "\"Text Me Merry Christmas\" is a song performed by Kristen Bell and a group that originated at what univeristy?",
+        "right_answer": "Indiana University",
+        "model_output": "Based on the context provided, Straight No Chaser originated at Indiana University.\n\nAnswer: Indiana University",
+        "extracted_output": "Based on the context provided, Straight No Chaser originated at Indiana University.\n\nAnswer: Indiana University",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In what 2 countries did both X-Large and A Bathing Ape have stores?",
+        "right_answer": "Japan and Hong Kong",
+        "model_output": "Based on the provided text, X-Large had stores in Japan and Hong Kong, and A Bathing Ape had stores in Japan and Hong Kong.\n\nTherefore, the two countries where both had stores are **Japan** and **Hong Kong**.",
+        "extracted_output": "Based on the provided text, X-Large had stores in Japan and Hong Kong, and A Bathing Ape had stores in Japan and Hong Kong.\n\nTherefore, the two countries where both had stores are **Japan** and **Hong Kong**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Are Ruggero Deodato from Italy, and Mexican Alejandro Springall, both film directors?",
+        "right_answer": "yes",
+        "model_output": "Based on the provided text, yes, both Ruggero Deodato and Alejandro Springall are film directors.\n\nThe text states: \"Ruggero Deodato (born 7 May 1939) is an Italian film director, screenwriter, and actor.\" It also states: \"Alejandro Springall is a Mexican film director and producer.\"",
+        "extracted_output": "Based on the provided text, yes, both Ruggero Deodato and Alejandro Springall are film directors.\n\nThe text states: \"Ruggero Deodato (born 7 May 1939) is an Italian film director, screenwriter, and actor.\" It also states: \"Alejandro Springall is a Mexican film director and producer.\"",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What profession does John Lanchester and Alan Dean Foster have in common?",
+        "right_answer": "novelist",
+        "model_output": "Based on the provided text, both John Lanchester and Alan Dean Foster are writers.",
+        "extracted_output": "Based on the provided text, both John Lanchester and Alan Dean Foster are writers.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which episode of SpongeBob SquarePants aired first, The Clash of Triton or To SquarePants or Not to SquarePants?\"",
+        "right_answer": "To SquarePants or Not to SquarePants",
+        "model_output": "Based on the provided text, \"The Clash of Triton\" aired on July 5, 2010. The text also mentions that \"To SquarePants or Not to SquarePants\" was broadcast as part of the show's tenth anniversary celebration in 2009. Therefore, **\"To SquarePants or Not to SquarePants\"** aired first.",
+        "extracted_output": "Based on the provided text, \"The Clash of Triton\" aired on July 5, 2010. The text also mentions that \"To SquarePants or Not to SquarePants\" was broadcast as part of the show's tenth anniversary celebration in 2009. Therefore, **\"To SquarePants or Not to SquarePants\"** aired first.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "This Celtic ruler who was born in AD 43 ruled southeastern Britain prior to conquest by which empire?",
+        "right_answer": "Roman",
+        "model_output": "Based on the provided text, the Celtic ruler born in AD 43 who ruled southeastern Britain prior to conquest was Togodumnus, and the conquest was by the **Roman Empire**.",
+        "extracted_output": "Based on the provided text, the Celtic ruler born in AD 43 who ruled southeastern Britain prior to conquest was Togodumnus, and the conquest was by the **Roman Empire**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What film adaptation do both Jerome Bernard and Ira Lewis have in common?",
+        "right_answer": "Chinese Coffee",
+        "model_output": "Based on the provided text, Jerome Bernard \"Jerry\" Orbach starred in the film adaptation of *Chinese Coffee*, which was written by Ira Lewis. Therefore, the film adaptation they have in common is **Chinese Coffee**.",
+        "extracted_output": "Based on the provided text, Jerome Bernard \"Jerry\" Orbach starred in the film adaptation of *Chinese Coffee*, which was written by Ira Lewis. Therefore, the film adaptation they have in common is **Chinese Coffee**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Where was the film set in which the daughter of Shashi Kapoor, along side Sarat Pujari and Navni Parihar, set?",
+        "right_answer": "Orissa",
+        "model_output": "Based on the context provided, the film in which Sanjna Kapoor (daughter of Shashi Kapoor) starred alongside Sarat Pujari and Navni Parihar is **Aranyaka (A Trip Into the Jungle)**. The context states that this film is \"set in rural Orissa.\"",
+        "extracted_output": "Based on the context provided, the film in which Sanjna Kapoor (daughter of Shashi Kapoor) starred alongside Sarat Pujari and Navni Parihar is **Aranyaka (A Trip Into the Jungle)**. The context states that this film is \"set in rural Orissa.\"",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Giselle Cossard was known as Mother Giselle of what type of diety?",
+        "right_answer": "major water deity",
+        "model_output": "Based on the text provided, Giselle Cossard was known as Mother Giselle of **Yemoja**.",
+        "extracted_output": "Based on the text provided, Giselle Cossard was known as Mother Giselle of **Yemoja**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Chiang Chungcheng was involved involved in what battle in 1942?",
+        "right_answer": "Battle of Prome",
+        "model_output": "Based on the provided text, Chiang Chungcheng (Chiang Kai-shek) was involved in the **Battle of Prome (pyay-1942)**. The text states that during this battle, he believed \"As long as the British hold Prome, we hold Toungoo.\"",
+        "extracted_output": "Based on the provided text, Chiang Chungcheng (Chiang Kai-shek) was involved in the **Battle of Prome (pyay-1942)**. The text states that during this battle, he believed \"As long as the British hold Prome, we hold Toungoo.\"",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Where is the company that distributed XXXTentacion's single \"Revenge\" based?",
+        "right_answer": "San Francisco, California",
+        "model_output": "Based on the context provided, the company that distributed XXXTentacion's single \"Revenge\" is EMPIRE. The context states that EMPIRE is based in San Francisco, California.\n\nAnswer: San Francisco, California",
+        "extracted_output": "Based on the context provided, the company that distributed XXXTentacion's single \"Revenge\" is EMPIRE. The context states that EMPIRE is based in San Francisco, California.\n\nAnswer: San Francisco, California",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The organization that Nicolae Titulescu served two terms as president was founded on what date?",
+        "right_answer": "10 January 1920",
+        "model_output": "The organization that Nicolae Titulescu served two terms as president was the League of Nations, which was founded on **10 January 1920**.",
+        "extracted_output": "The organization that Nicolae Titulescu served two terms as president was the League of Nations, which was founded on **10 January 1920**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In which year was the King who made the 1925 Birthday Honours born?",
+        "right_answer": "1865",
+        "model_output": "Based on the provided text, the King who made the 1925 Birthday Honours was George V. The text states that George V was born on 3 June 1865.\n\nAnswer: 1865",
+        "extracted_output": "Based on the provided text, the King who made the 1925 Birthday Honours was George V. The text states that George V was born on 3 June 1865.\n\nAnswer: 1865",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Are Der Rosenkavalier and I Capuleti e i Montecchi both comic operas?",
+        "right_answer": "no",
+        "model_output": "Based on the context provided, **no**, they are not both comic operas.\n\n*   **Der Rosenkavalier** is explicitly described as a \"comic opera.\"\n*   **I Capuleti e i Montecchi** is described as an \"Italian opera (\"Tragedia lirica\")\", which translates to \"lyric tragedy.\"",
+        "extracted_output": "Based on the context provided, **no**, they are not both comic operas.\n\n*   **Der Rosenkavalier** is explicitly described as a \"comic opera.\"\n*   **I Capuleti e i Montecchi** is described as an \"Italian opera (\"Tragedia lirica\")\", which translates to \"lyric tragedy.\"",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What stadium does the team who has Kent Baer as the defensive coordinator play its home games?",
+        "right_answer": "Sam Boyd Stadium",
+        "model_output": "Based on the provided text, Kent Lex Baer is the defensive coordinator for the UNLV Rebels. The UNLV Rebels play their home games at Sam Boyd Stadium in Whitney, Nevada.\n\n**Answer:** Sam Boyd Stadium",
+        "extracted_output": "Based on the provided text, Kent Lex Baer is the defensive coordinator for the UNLV Rebels. The UNLV Rebels play their home games at Sam Boyd Stadium in Whitney, Nevada.\n\n**Answer:** Sam Boyd Stadium",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who were the lead members of the group of actors who were in the film which was remade as the first film of \"Ocean's Trilogy\"?",
+        "right_answer": "Frank Sinatra, Dean Martin, Sammy Davis Jr.",
+        "model_output": "Based on the context provided, the film that was remade as the first film of the \"Ocean's Trilogy\" is the 1960 Rat Pack film *Ocean's 11*. The lead members of the Rat Pack, who were in that film, were Frank Sinatra, Dean Martin, and Sammy Davis Jr. (with Peter Lawford and Joey Bishop also being part of the group).",
+        "extracted_output": "Based on the context provided, the film that was remade as the first film of the \"Ocean's Trilogy\" is the 1960 Rat Pack film *Ocean's 11*. The lead members of the Rat Pack, who were in that film, were Frank Sinatra, Dean Martin, and Sammy Davis Jr. (with Peter Lawford and Joey Bishop also being part of the group).",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Operation Cold Comfort was a failed raid by a special forces unit founded in what year?",
+        "right_answer": "1941",
+        "model_output": "Based on the provided text, Operation Cold Comfort was a failed SAS raid. The SAS was founded in 1941.\n\nAnswer: 1941",
+        "extracted_output": "Based on the provided text, Operation Cold Comfort was a failed SAS raid. The SAS was founded in 1941.\n\nAnswer: 1941",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which aircraft engine powers a General Dynamics aircraft of which over 4500 have been built?",
+        "right_answer": "Pratt & Whitney F100",
+        "model_output": "Based on the provided text, the aircraft engine that powers a General Dynamics aircraft of which over 4,500 have been built is the **Pratt & Whitney F100**.\n\nThe text states that the General Dynamics F-16 Fighting Falcon (over 4,500 built) is powered by the Pratt & Whitney F100 afterburning turbofan engine.",
+        "extracted_output": "Based on the provided text, the aircraft engine that powers a General Dynamics aircraft of which over 4,500 have been built is the **Pratt & Whitney F100**.\n\nThe text states that the General Dynamics F-16 Fighting Falcon (over 4,500 built) is powered by the Pratt & Whitney F100 afterburning turbofan engine.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The trophy given to the winner of the college football game between University of Idaho Vandals and University of Montana Grizzlies is derived from which European culture?",
+        "right_answer": "German",
+        "model_output": "Based on the provided text, the trophy is called the \"Little Brown Stein.\" The text explains that \"stein\" is an English neologism for traditional beer mugs, but in German, the word \"stein\" means stone. The trophy is a large stein mug, which is a type of beer mug traditionally associated with German culture.\n\n**Answer:** German",
+        "extracted_output": "Based on the provided text, the trophy is called the \"Little Brown Stein.\" The text explains that \"stein\" is an English neologism for traditional beer mugs, but in German, the word \"stein\" means stone. The trophy is a large stein mug, which is a type of beer mug traditionally associated with German culture.\n\n**Answer:** German",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What year did The Chronicle of Philanthropy's publishing overlap with Antic?",
+        "right_answer": "1988",
+        "model_output": "Let’s check the publication years for both:\n\n- **The Chronicle of Philanthropy**: founded in 1988, still publishing.\n- **Antic**: published from April 1982 until June/July 1990.\n\nThe overlap in publication years is from **1988** (when *The Chronicle of Philanthropy* started) until **1990** (when *Antic* ended).\n\nSo, the years of overlap are **1988, 1989, and 1990**.\n\n**Answer:** 1988 to 1990.",
+        "extracted_output": "Let’s check the publication years for both:\n\n- **The Chronicle of Philanthropy**: founded in 1988, still publishing.\n- **Antic**: published from April 1982 until June/July 1990.\n\nThe overlap in publication years is from **1988** (when *The Chronicle of Philanthropy* started) until **1990** (when *Antic* ended).\n\nSo, the years of overlap are **1988, 1989, and 1990**.\n\n**Answer:** 1988 to 1990.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Eduard Schweizer teaches at a German university with over how many students? ",
+        "right_answer": "26,000",
+        "model_output": "Based on the context provided, Eduard Schweizer taught at the University of Zurich, which has over **26,000** students.",
+        "extracted_output": "Based on the context provided, Eduard Schweizer taught at the University of Zurich, which has over **26,000** students.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What giant silverware company was started as a religious Utopian group and was for many years run by Pierrepont Noyes?",
+        "right_answer": "Oneida Limited",
+        "model_output": "Based on the context provided, the giant silverware company that started as a religious Utopian group and was run by Pierrepont Noyes is **Oneida Limited**.",
+        "extracted_output": "Based on the context provided, the giant silverware company that started as a religious Utopian group and was run by Pierrepont Noyes is **Oneida Limited**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Ed Oxenbould plays Tyler in a film directed by which famous director?",
+        "right_answer": "M. Night Shyamalan",
+        "model_output": "Based on the context provided, Ed Oxenbould plays Tyler in *The Visit*, which was written and directed by M. Night Shyamalan.\n\nAnswer: M. Night Shyamalan",
+        "extracted_output": "Based on the context provided, Ed Oxenbould plays Tyler in *The Visit*, which was written and directed by M. Night Shyamalan.\n\nAnswer: M. Night Shyamalan",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Are Harry Kizirian and Howard Kazanjian known for the same industry?",
+        "right_answer": "no",
+        "model_output": "Based on the provided text, Harry Kizirian was a member of the United States Marine Corps who served in World War II, while Howard G. Kazanjian is an American film producer known for \"Raiders of the Lost Ark\" and \"Return of the Jedi.\"\n\nTherefore, they are not known for the same industry.\n\nAnswer: No",
+        "extracted_output": "Based on the provided text, Harry Kizirian was a member of the United States Marine Corps who served in World War II, while Howard G. Kazanjian is an American film producer known for \"Raiders of the Lost Ark\" and \"Return of the Jedi.\"\n\nTherefore, they are not known for the same industry.\n\nAnswer: No",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What city does Paul Clyne and David Soares have in common?",
+        "right_answer": "New York",
+        "model_output": "Based on the text provided, Paul Clyne and David Soares both have a connection to **Albany, New York**.\n\nPaul Clyne was the District Attorney of Albany County and later had an office in Albany. David Soares defeated Clyne and became the Albany County District Attorney.",
+        "extracted_output": "Based on the text provided, Paul Clyne and David Soares both have a connection to **Albany, New York**.\n\nPaul Clyne was the District Attorney of Albany County and later had an office in Albany. David Soares defeated Clyne and became the Albany County District Attorney.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "which university was founded first Duke University or Tufts University?",
+        "right_answer": "Duke University",
+        "model_output": "Based on the provided text, Tufts University was founded first. Tufts College was established in 1852, while Duke University was founded in 1838 but did not become Duke University until 1924.\n\n**Answer:** Tufts University (founded in 1852) was founded before Duke University (founded as a school in 1838, but became Duke University in 1924).",
+        "extracted_output": "Based on the provided text, Tufts University was founded first. Tufts College was established in 1852, while Duke University was founded in 1838 but did not become Duke University until 1924.\n\n**Answer:** Tufts University (founded in 1852) was founded before Duke University (founded as a school in 1838, but became Duke University in 1924).",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is Opry Mills in Nashville, Tennessee?",
+        "right_answer": "super-regional shopping mall",
+        "model_output": "Based on the context provided, Opry Mills is a super-regional shopping mall in Nashville, Tennessee. It is owned by Simon Property Group and opened in 2000 on the former site of the Opryland USA theme park.",
+        "extracted_output": "Based on the context provided, Opry Mills is a super-regional shopping mall in Nashville, Tennessee. It is owned by Simon Property Group and opened in 2000 on the former site of the Opryland USA theme park.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who is this American cartoonist, writer, producer, animator, and voice actor that worked with this multiple Shuster Award, Harvey Award and Eisner Award nominee and an Eisner Award–winning comic book creator?",
+        "right_answer": "Matt Groening",
+        "model_output": "Based on the context provided, the American cartoonist, writer, producer, animator, and voice actor is **Matt Groening**. He worked with Ian Boothby, who is the multiple Shuster Award, Harvey Award and Eisner Award nominee and Eisner Award–winning comic book creator mentioned.",
+        "extracted_output": "Based on the context provided, the American cartoonist, writer, producer, animator, and voice actor is **Matt Groening**. He worked with Ian Boothby, who is the multiple Shuster Award, Harvey Award and Eisner Award nominee and Eisner Award–winning comic book creator mentioned.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What CBS-affiliated station serves Pontotoc County, Oklahoma?",
+        "right_answer": "KXII",
+        "model_output": "Based on the context provided, the CBS-affiliated station that serves Pontotoc County, Oklahoma, is **KXII**.",
+        "extracted_output": "Based on the context provided, the CBS-affiliated station that serves Pontotoc County, Oklahoma, is **KXII**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": " Park Seo-joon is best known for his role in a series that premiered on what month and day?",
+        "right_answer": "May 22",
+        "model_output": "Based on the context provided, Park Seo-joon is best known for his role in \"Fight for My Way\", which premiered on **May 22**.",
+        "extracted_output": "Based on the context provided, Park Seo-joon is best known for his role in \"Fight for My Way\", which premiered on **May 22**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "When was the American singer, songwriter, record producer, dancer and actress born who's second studio album is Chapter II?",
+        "right_answer": "October 13, 1980",
+        "model_output": "Based on the provided text, the American singer, songwriter, record producer, dancer and actress whose second studio album is *Chapter II* is Ashanti. She was born on October 13, 1980.\n\nAnswer: October 13, 1980",
+        "extracted_output": "Based on the provided text, the American singer, songwriter, record producer, dancer and actress whose second studio album is *Chapter II* is Ashanti. She was born on October 13, 1980.\n\nAnswer: October 13, 1980",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Tysons Galleria is located in what county?",
+        "right_answer": "Fairfax County",
+        "model_output": "Based on the provided text, Tysons Galleria is located in Fairfax County, Virginia.",
+        "extracted_output": "Based on the provided text, Tysons Galleria is located in Fairfax County, Virginia.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Are both movies Nerdcore Rising and What Would Jesus Buy? focused on similar topics?",
+        "right_answer": "no",
+        "model_output": "Based on the provided text, the two movies do not focus on similar topics.\n\n*   **Nerdcore Rising** is a documentary/concert film about nerdcore hip hop artists.\n*   **What Would Jesus Buy?** is a documentary about consumerism and Christianity, taking its title from the \"What would Jesus do?\" phrase.\n\nTherefore, the answer is no.",
+        "extracted_output": "Based on the provided text, the two movies do not focus on similar topics.\n\n*   **Nerdcore Rising** is a documentary/concert film about nerdcore hip hop artists.\n*   **What Would Jesus Buy?** is a documentary about consumerism and Christianity, taking its title from the \"What would Jesus do?\" phrase.\n\nTherefore, the answer is no.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which Oxford University graduate did Midge Mackenzie interview in \"Women Talking\"?",
+        "right_answer": "Kate Millett",
+        "model_output": "Based on the provided text, Midge Mackenzie interviewed Kate Millett in \"Women Talking\".",
+        "extracted_output": "Based on the provided text, Midge Mackenzie interviewed Kate Millett in \"Women Talking\".",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which other film did one of the supporting cast in \"Sleepless in Seattle\" appear?",
+        "right_answer": "\"Now and Then\" (1995)",
+        "model_output": "Based on the provided text, the supporting cast of \"Sleepless in Seattle\" includes Gaby Hoffmann and Rita Wilson. The text states that Gaby Hoffmann is known for her roles in films including \"Field of Dreams\", \"Uncle Buck\", \"Now and Then\", and \"Volcano\". It also states that Rita Wilson appeared in the films \"Now and Then\", \"Jingle All the Way\", \"The Story of Us\", and \"Runaway Bride\".\n\nTherefore, one film that a supporting cast member appeared in is **\"Now and Then\"** (which features both Gaby Hoffmann and Rita Wilson).",
+        "extracted_output": "Based on the provided text, the supporting cast of \"Sleepless in Seattle\" includes Gaby Hoffmann and Rita Wilson. The text states that Gaby Hoffmann is known for her roles in films including \"Field of Dreams\", \"Uncle Buck\", \"Now and Then\", and \"Volcano\". It also states that Rita Wilson appeared in the films \"Now and Then\", \"Jingle All the Way\", \"The Story of Us\", and \"Runaway Bride\".\n\nTherefore, one film that a supporting cast member appeared in is **\"Now and Then\"** (which features both Gaby Hoffmann and Rita Wilson).",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who directed the 1940 film in which John Arledge appeared?",
+        "right_answer": "John Ford",
+        "model_output": "Based on the provided text, John Arledge appeared in the 1940 film *Mexican Spitfire Out West*, which was directed by Leslie Goodwins.\n\nAnswer: Leslie Goodwins",
+        "extracted_output": "Based on the provided text, John Arledge appeared in the 1940 film *Mexican Spitfire Out West*, which was directed by Leslie Goodwins.\n\nAnswer: Leslie Goodwins",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which has more members, Dada or Alt-J?",
+        "right_answer": "Alt-J",
+        "model_output": "Dada is a three-piece band, while Alt-J is a four-piece band.  \n\nTherefore, **Alt-J** has more members.",
+        "extracted_output": "Dada is a three-piece band, while Alt-J is a four-piece band.  \n\nTherefore, **Alt-J** has more members.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which American sketch comedy television series starring John C. Reilly was produced by Abso Lutely Productions?",
+        "right_answer": "Check It Out!",
+        "model_output": "Based on the context provided, the American sketch comedy television series starring John C. Reilly that was produced by Abso Lutely Productions is **Check It Out! with Dr. Steve Brule**.",
+        "extracted_output": "Based on the context provided, the American sketch comedy television series starring John C. Reilly that was produced by Abso Lutely Productions is **Check It Out! with Dr. Steve Brule**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which of the teams for which Colin Kolles is the former team principal and managing director was sold and renamed Force India at the end of the 2007?",
+        "right_answer": "Spyker F1",
+        "model_output": "Based on the context provided, the team that was sold and renamed Force India at the end of the 2007 season was the **Spyker F1 Team**. Colin Kolles was the team principal and managing director of this team (which was previously known as Jordan, Midland, and Spyker) from 2005 to 2008.",
+        "extracted_output": "Based on the context provided, the team that was sold and renamed Force India at the end of the 2007 season was the **Spyker F1 Team**. Colin Kolles was the team principal and managing director of this team (which was previously known as Jordan, Midland, and Spyker) from 2005 to 2008.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In what city does the most successful American and international five-and-dime business have a historic building?",
+        "right_answer": "Watertown, New York",
+        "model_output": "Based on the context provided, the most successful American and international five-and-dime business is the F. W. Woolworth Company. The historic building associated with it is the Woolworth Building in Watertown, New York.\n\n**Answer: Watertown**",
+        "extracted_output": "Based on the context provided, the most successful American and international five-and-dime business is the F. W. Woolworth Company. The historic building associated with it is the Woolworth Building in Watertown, New York.\n\n**Answer: Watertown**",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "How do the Peter Laufer books Forbidden Creatures and No Animals Were Harmed differ in their focus on animals?",
+        "right_answer": "his own opinions changed",
+        "model_output": "Based on the provided text, the two books differ in their focus as follows:\n\n- **Forbidden Creatures** focuses on the world of animal smuggling and the ownership of exotic pets, with a strong emphasis on the specific case of Travis, the chimpanzee who attacked Charla Nash.\n- **No Animals Were Harmed** focuses on the line between using animals for entertainment and abusing them, exploring the beliefs of people who work with animals and how the author's own opinions on that line changed.",
+        "extracted_output": "Based on the provided text, the two books differ in their focus as follows:\n\n- **Forbidden Creatures** focuses on the world of animal smuggling and the ownership of exotic pets, with a strong emphasis on the specific case of Travis, the chimpanzee who attacked Charla Nash.\n- **No Animals Were Harmed** focuses on the line between using animals for entertainment and abusing them, exploring the beliefs of people who work with animals and how the author's own opinions on that line changed.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The Gate is a song from the album scheduled for release in what month?",
+        "right_answer": "November 2017",
+        "model_output": "Based on the context provided, the album \"Utopia\" is scheduled for release in November 2017.\n\nAnswer: November",
+        "extracted_output": "Based on the context provided, the album \"Utopia\" is scheduled for release in November 2017.\n\nAnswer: November",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who won the special election in 2014 to replace Bill Young?",
+        "right_answer": "David Jolly",
+        "model_output": "Based on the context provided, David Wilson Jolly won the special election in 2014 to replace Bill Young.",
+        "extracted_output": "Based on the context provided, David Wilson Jolly won the special election in 2014 to replace Bill Young.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is the mascot of the oldest private university in Georgia?",
+        "right_answer": "The Bears",
+        "model_output": "The oldest private university in Georgia is Mercer University. Its mascot is the Bears.\n\nAnswer: Bears",
+        "extracted_output": "The oldest private university in Georgia is Mercer University. Its mascot is the Bears.\n\nAnswer: Bears",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Said Fazal Akbar was appointed Governor by the President of Afghanistan that served until what day?",
+        "right_answer": "29 September 2014",
+        "model_output": "Based on the provided text, Said Fazal Akbar was appointed Governor by President Hamid Karzai. The text states that Hamid Karzai served as President of Afghanistan from 7 December 2004 to 29 September 2014. However, the text does not specify the exact day that Said Fazal Akbar's governorship ended. Therefore, the answer cannot be determined from the given information.",
+        "extracted_output": "Based on the provided text, Said Fazal Akbar was appointed Governor by President Hamid Karzai. The text states that Hamid Karzai served as President of Afghanistan from 7 December 2004 to 29 September 2014. However, the text does not specify the exact day that Said Fazal Akbar's governorship ended. Therefore, the answer cannot be determined from the given information.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Sadok Sassi played for a national team that made its first World Cup in what year?",
+        "right_answer": "1978",
+        "model_output": "Based on the text provided, Sadok Sassi played for the Tunisia national football team. The text states that Tunisia qualified for its first FIFA World Cup in 1978.\n\nAnswer: 1978",
+        "extracted_output": "Based on the text provided, Sadok Sassi played for the Tunisia national football team. The text states that Tunisia qualified for its first FIFA World Cup in 1978.\n\nAnswer: 1978",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Otterington railway station was on a 393 mi major railway that linked Edinburgh to what city?",
+        "right_answer": "London",
+        "model_output": "Based on the context provided, the East Coast Main Line (ECML) is a 393 mi major railway link between London and Edinburgh.\n\nTherefore, Otterington railway station was on a 393 mi major railway that linked Edinburgh to **London**.",
+        "extracted_output": "Based on the context provided, the East Coast Main Line (ECML) is a 393 mi major railway link between London and Edinburgh.\n\nTherefore, Otterington railway station was on a 393 mi major railway that linked Edinburgh to **London**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Are both Coldplay and Pierre Bouvier from the same country?",
+        "right_answer": "no",
+        "model_output": "Based on the provided text, Coldplay is a British rock band, and Pierre Bouvier is a Canadian singer. Therefore, they are not from the same country.\n\nAnswer: No",
+        "extracted_output": "Based on the provided text, Coldplay is a British rock band, and Pierre Bouvier is a Canadian singer. Therefore, they are not from the same country.\n\nAnswer: No",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Heinrich Gross participated in the Nazi regime's Aktion T4 more commonly referred to as what?",
+        "right_answer": "Euthanasia Program",
+        "model_output": "Based on the context provided, Heinrich Gross participated in the Nazi regime's Aktion T4, which is more commonly referred to as the **euthanasia program** (or Nazi forced euthanasia program).",
+        "extracted_output": "Based on the context provided, Heinrich Gross participated in the Nazi regime's Aktion T4, which is more commonly referred to as the **euthanasia program** (or Nazi forced euthanasia program).",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What is the birthday of this Anglo-Irish actress, courtean, and mistress, who was the mother to the illegitimate daughter of King William IV?",
+        "right_answer": "22 November",
+        "model_output": "Based on the provided text, the birthday of Dorothea Jordan is **22 November 1761**.",
+        "extracted_output": "Based on the provided text, the birthday of Dorothea Jordan is **22 November 1761**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "St. John of the Cross Episcopal Church has a rectory that was in a style that was a product of what earlier style?",
+        "right_answer": "Hellenism",
+        "model_output": "Based on the text provided, the rectory of St. John of the Cross Episcopal Church is described as a \"Greek Revival style frame dwelling.\" The text also states that the Greek Revival \"may be looked upon as the last phase in the development of Neoclassical architecture.\"\n\nTherefore, the style of the rectory was a product of **Neoclassical architecture**.",
+        "extracted_output": "Based on the text provided, the rectory of St. John of the Cross Episcopal Church is described as a \"Greek Revival style frame dwelling.\" The text also states that the Greek Revival \"may be looked upon as the last phase in the development of Neoclassical architecture.\"\n\nTherefore, the style of the rectory was a product of **Neoclassical architecture**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Alice David is the voice of Lara Croft in a video game developed by which company ?",
+        "right_answer": "Crystal Dynamics",
+        "model_output": "Based on the context provided, Alice David is the voice of the French dub of Lara Croft in the video game \"Tomb Raider\". The text states that \"Tomb Raider\" (the 2013 reboot) was developed by **Crystal Dynamics**.",
+        "extracted_output": "Based on the context provided, Alice David is the voice of the French dub of Lara Croft in the video game \"Tomb Raider\". The text states that \"Tomb Raider\" (the 2013 reboot) was developed by **Crystal Dynamics**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Where is the closest relative to the whale located?",
+        "right_answer": "sub-Saharan Africa",
+        "model_output": "Based on the text provided, the closest living relative to the whale is the hippopotamus. The text states that whales and hippopotamuses diverged about 40 million years ago. The hippopotamus is found in sub-Saharan Africa.",
+        "extracted_output": "Based on the text provided, the closest living relative to the whale is the hippopotamus. The text states that whales and hippopotamuses diverged about 40 million years ago. The hippopotamus is found in sub-Saharan Africa.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Indie studio Jumpship developed what puzzle-platform video game released in July 2010?",
+        "right_answer": "Limbo",
+        "model_output": "Based on the context provided, the indie studio Jumpship developed *Somerville*, which is an upcoming game. The game released in July 2010 is *Limbo*, which was developed by Playdead, not Jumpship.\n\nTherefore, the correct answer to the question is: **Limbo**.",
+        "extracted_output": "Based on the context provided, the indie studio Jumpship developed *Somerville*, which is an upcoming game. The game released in July 2010 is *Limbo*, which was developed by Playdead, not Jumpship.\n\nTherefore, the correct answer to the question is: **Limbo**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which magazine ranked the Indian Carnatic vocalist who collaborated with classical pianist Anil Srinivasan among 35 Game Changers under 35?",
+        "right_answer": "India Today",
+        "model_output": "The Indian Carnatic vocalist who collaborated with classical pianist Anil Srinivasan is Sikkil C. Gurucharan. According to the context, the magazine *India Today* featured him among 35 Game Changers Under (the age of) 35 in India.\n\nAnswer: India Today",
+        "extracted_output": "The Indian Carnatic vocalist who collaborated with classical pianist Anil Srinivasan is Sikkil C. Gurucharan. According to the context, the magazine *India Today* featured him among 35 Game Changers Under (the age of) 35 in India.\n\nAnswer: India Today",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which facility was founded in Missouri, Discovery Zone or Valentino's?",
+        "right_answer": "Discovery Zone",
+        "model_output": "Based on the provided text, Discovery Zone was founded in Missouri. The first location opened in Kansas City, Missouri in October 1989. Valentino's was founded in Lincoln, Nebraska.\n\nAnswer: Discovery Zone",
+        "extracted_output": "Based on the provided text, Discovery Zone was founded in Missouri. The first location opened in Kansas City, Missouri in October 1989. Valentino's was founded in Lincoln, Nebraska.\n\nAnswer: Discovery Zone",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What was the middle name of the actress who was cast alongside Harvey Fierstein, Linda Hart, Dick Latessa, Clarke Thorell, Mary Bond Davis, Laura Bell Bundy, Matthew Morrison, Corey Reynolds, and Marissa Jaret Winokur in Hairspray?",
+        "right_answer": "Marie",
+        "model_output": "Based on the provided text, the actress cast alongside those listed in *Hairspray* is Kerry Marie Butler. Her middle name is **Marie**.",
+        "extracted_output": "Based on the provided text, the actress cast alongside those listed in *Hairspray* is Kerry Marie Butler. Her middle name is **Marie**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Kenneth L. Gile is the Chief Operating Officer of an airline with its head office in what airport?",
+        "right_answer": "Dubai International Airport",
+        "model_output": "Kenneth L. Gile is the Chief Operating Officer of flydubai, which has its head office in Terminal 2 of Dubai International Airport.",
+        "extracted_output": "Kenneth L. Gile is the Chief Operating Officer of flydubai, which has its head office in Terminal 2 of Dubai International Airport.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What occupations do both Ian Hunter and Rob Thomas have?",
+        "right_answer": "singer, songwriter",
+        "model_output": "Based on the provided text, both Ian Hunter and Rob Thomas are singers and songwriters.",
+        "extracted_output": "Based on the provided text, both Ian Hunter and Rob Thomas are singers and songwriters.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Kevin Watson currently manages which Southern League football team?",
+        "right_answer": "Bishop's Stortford",
+        "model_output": "Based on the provided text, Kevin Watson is currently the manager of Bishop's Stortford.\n\n**Answer: Bishop's Stortford**",
+        "extracted_output": "Based on the provided text, Kevin Watson is currently the manager of Bishop's Stortford.\n\n**Answer: Bishop's Stortford**",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "The musical composer of Manru was a spokesman for what country's independence?",
+        "right_answer": "Polish independence",
+        "model_output": "Based on the context provided, Ignacy Jan Paderewski was the musical composer of Manru and was a spokesman for Polish independence.\n\nAnswer: Poland",
+        "extracted_output": "Based on the context provided, Ignacy Jan Paderewski was the musical composer of Manru and was a spokesman for Polish independence.\n\nAnswer: Poland",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What was Richard Connell's best known work The Hounds of Zaroff also published as?",
+        "right_answer": "The Most Dangerous Game",
+        "model_output": "Based on the provided text, Richard Connell's best known work \"The Most Dangerous Game\" is also published as \"The Hounds of Zaroff\".",
+        "extracted_output": "Based on the provided text, Richard Connell's best known work \"The Most Dangerous Game\" is also published as \"The Hounds of Zaroff\".",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "New Hampshire Route 124 runs between two regions, one of which is found in Cheshire County, New Hampshire, United States with the population of about 2000 and is named what?",
+        "right_answer": "Marlborough",
+        "model_output": "Based on the context provided, New Hampshire Route 124 runs from Marlborough to the Massachusetts border. Marlborough is described as a town in Cheshire County with a population of 2,063 at the 2010 census.\n\n**Answer:** Marlborough",
+        "extracted_output": "Based on the context provided, New Hampshire Route 124 runs from Marlborough to the Massachusetts border. Marlborough is described as a town in Cheshire County with a population of 2,063 at the 2010 census.\n\n**Answer:** Marlborough",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In what state is the manufacturer of Bisquick headquartered?",
+        "right_answer": "Minnesota",
+        "model_output": "Based on the provided text, Bisquick is sold by General Mills under its Betty Crocker brand. General Mills is headquartered in Golden Valley, Minnesota.\n\n**Answer:** Minnesota",
+        "extracted_output": "Based on the provided text, Bisquick is sold by General Mills under its Betty Crocker brand. General Mills is headquartered in Golden Valley, Minnesota.\n\n**Answer:** Minnesota",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "How many major novels did the author write, whose 1811 book was adapted for a 2008 film with a screenplay by Andrew Davies ?",
+        "right_answer": "six",
+        "model_output": "Based on the provided text, the author whose 1811 book was adapted for a 2008 film with a screenplay by Andrew Davies is Jane Austen. The text states she is \"known primarily for her six major novels.\"\n\nAnswer: 6",
+        "extracted_output": "Based on the provided text, the author whose 1811 book was adapted for a 2008 film with a screenplay by Andrew Davies is Jane Austen. The text states she is \"known primarily for her six major novels.\"\n\nAnswer: 6",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Season 2 of Rick and Morty began with the episode directed by whom?",
+        "right_answer": "Wes Archer",
+        "model_output": "Based on the provided text, the first episode of Season 2 of \"Rick and Morty\" is \"A Rickle in Time,\" which was directed by Wes Archer.",
+        "extracted_output": "Based on the provided text, the first episode of Season 2 of \"Rick and Morty\" is \"A Rickle in Time,\" which was directed by Wes Archer.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which movie was filmed first \"The Guest\" or \"You're Next\"?",
+        "right_answer": "You're Next",
+        "model_output": "Based on the provided text, \"You're Next\" is a 2011 film, and \"The Guest\" is a 2014 film. Therefore, **\"You're Next\"** was filmed first.",
+        "extracted_output": "Based on the provided text, \"You're Next\" is a 2011 film, and \"The Guest\" is a 2014 film. Therefore, **\"You're Next\"** was filmed first.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In what year was the singer who popularized \"I'll Keep the Lovelight Burning\" born?",
+        "right_answer": "1927",
+        "model_output": "Let’s break this down.\n\nThe song \"I'll Keep the Lovelight Burning\" was popularized by Patti Page in 1949.  \nPatti Page was born Clara Ann Fowler on November 8, 1927.\n\nAnswer: 1927",
+        "extracted_output": "Let’s break this down.\n\nThe song \"I'll Keep the Lovelight Burning\" was popularized by Patti Page in 1949.  \nPatti Page was born Clara Ann Fowler on November 8, 1927.\n\nAnswer: 1927",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who directed the 1971 film in which Pat Ashton starred in?",
+        "right_answer": "Harry Booth",
+        "model_output": "Based on the provided text, Pat Ashton starred in the 1971 film *On the Buses*, which was directed by Harry Booth.\n\nAnswer: Harry Booth",
+        "extracted_output": "Based on the provided text, Pat Ashton starred in the 1971 film *On the Buses*, which was directed by Harry Booth.\n\nAnswer: Harry Booth",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which state in Southern Africa, whose capital is located in Salisbury, hosted the Currie Cup in which John David McPhun played?",
+        "right_answer": "Rhodesia",
+        "model_output": "Based on the provided text, John David McPhun played for Rhodesia in the Currie Cup. The text states that Rhodesia was an unrecognised state in southern Africa from 1965 to 1979, with its capital in Salisbury (now Harare), equivalent in territorial terms to modern Zimbabwe.\n\n**Answer:** Rhodesia",
+        "extracted_output": "Based on the provided text, John David McPhun played for Rhodesia in the Currie Cup. The text states that Rhodesia was an unrecognised state in southern Africa from 1965 to 1979, with its capital in Salisbury (now Harare), equivalent in territorial terms to modern Zimbabwe.\n\n**Answer:** Rhodesia",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Who was the winner of the season of The Rap Game where a contestant named Lady Leshurr as one of her influences?",
+        "right_answer": "Mani",
+        "model_output": "Based on the provided text, the winner of the season of *The Rap Game* where a contestant named Lady Leshurr as one of her influences was **Miss Mulatto**.\n\nThe text states: \"The Rap Game is an American reality television series... The winners of seasons 1, 2, and 3, respectively, were Miss Mulatto, Mani, and Nova.\" It also notes that \"The Rap Game\" season 2 competitor Nia Kay stated that Leshurr was one of her influences. Therefore, the season in question is season 1, which was won by Miss Mulatto.",
+        "extracted_output": "Based on the provided text, the winner of the season of *The Rap Game* where a contestant named Lady Leshurr as one of her influences was **Miss Mulatto**.\n\nThe text states: \"The Rap Game is an American reality television series... The winners of seasons 1, 2, and 3, respectively, were Miss Mulatto, Mani, and Nova.\" It also notes that \"The Rap Game\" season 2 competitor Nia Kay stated that Leshurr was one of her influences. Therefore, the season in question is season 1, which was won by Miss Mulatto.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "In which movie the Stephanie Kay Panabaker was alongside with her elder sister Danielle Nicole Panabaker?",
+        "right_answer": "\"Read It and Weep\" (2006)",
+        "model_output": "Based on the provided text, Stephanie Kay Panabaker (Kay Panabaker) was alongside her elder sister Danielle Nicole Panabaker in the movie **Read It and Weep**.",
+        "extracted_output": "Based on the provided text, Stephanie Kay Panabaker (Kay Panabaker) was alongside her elder sister Danielle Nicole Panabaker in the movie **Read It and Weep**.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "What distinction about his birth makes the contemporary of Bill Pollack unique as a winner of the Formula One World Drivers' Championship?",
+        "right_answer": "American-born",
+        "model_output": "Based on the text, the distinction is that Phil Hill, the contemporary of Bill Pollack, was the only American-born driver to win the Formula One World Drivers' Championship.",
+        "extracted_output": "Based on the text, the distinction is that Phil Hill, the contemporary of Bill Pollack, was the only American-born driver to win the Formula One World Drivers' Championship.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which services did Rock Nominees Ltd and  ISS A/S (Integrated Service Solutions) have in common?",
+        "right_answer": "cleaning, catering and security",
+        "model_output": "Based on the provided text, Rock Nominees Ltd and ISS A/S (Integrated Service Solutions) had **cleaning, catering, and security porterage** services in common.\n\nThe text states that RCO (Holdings) plc, in which Rock Nominees Ltd held shares, was \"in the cleaning, catering and security porterage business,\" and ISS A/S provides \"cleaning services, support services, property services, catering services, security services and facility management services.\"",
+        "extracted_output": "Based on the provided text, Rock Nominees Ltd and ISS A/S (Integrated Service Solutions) had **cleaning, catering, and security porterage** services in common.\n\nThe text states that RCO (Holdings) plc, in which Rock Nominees Ltd held shares, was \"in the cleaning, catering and security porterage business,\" and ISS A/S provides \"cleaning services, support services, property services, catering services, security services and facility management services.\"",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Is Velvetpark or Shape magazine written more for a lesbian and queer-identified female readership?",
+        "right_answer": "Velvetpark",
+        "model_output": "Based on the provided context, **Velvetpark** is written more for a lesbian and queer-identified female readership.\n\nThe context explicitly states that Velvetpark is a \"lesbian and feminist arts and culture website\" that \"hosts a social network and dating community for lesbians and queer-identified women.\" In contrast, Shape magazine is described as a \"women's fitness magazine\" with a formula focused on health and academic credibility, with no mention of a lesbian or queer-specific readership.",
+        "extracted_output": "Based on the provided context, **Velvetpark** is written more for a lesbian and queer-identified female readership.\n\nThe context explicitly states that Velvetpark is a \"lesbian and feminist arts and culture website\" that \"hosts a social network and dating community for lesbians and queer-identified women.\" In contrast, Shape magazine is described as a \"women's fitness magazine\" with a formula focused on health and academic credibility, with no mention of a lesbian or queer-specific readership.",
+        "extract_answer_code": "None"
+    },
+    {
+        "question": "Which season did the UCF Knights represent at an American metropolitan public research university in Orlando, Florida?",
+        "right_answer": "2010 NCAA Division",
+        "model_output": "Based on the provided text, the UCF Knights football team represented the University of Central Florida, which is described as \"an American metropolitan public research university in Orlando, Florida,\" in the **2008, 2010, and 2015 seasons** (as well as the program's entire history). However, if the question is asking for a specific season mentioned in the context that directly ties to that description, the most direct answer is **2008**, as the first sentence of the context explicitly states: \"The 2008 UCF Knights football team represented the University of Central Florida...\" and the university is later described with that exact phrasing.\n\n**Answer: 2008**",
+        "extracted_output": "Based on the provided text, the UCF Knights football team represented the University of Central Florida, which is described as \"an American metropolitan public research university in Orlando, Florida,\" in the **2008, 2010, and 2015 seasons** (as well as the program's entire history). However, if the question is asking for a specific season mentioned in the context that directly ties to that description, the most direct answer is **2008**, as the first sentence of the context explicitly states: \"The 2008 UCF Knights football team represented the University of Central Florida...\" and the university is later described with that exact phrasing.\n\n**Answer: 2008**",
+        "extract_answer_code": "None"
+    }
+]

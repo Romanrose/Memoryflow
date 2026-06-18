@@ -1,0 +1,22 @@
+{
+    "1": {
+        "score": 0.1154205398941261,
+        "success": {
+            "2": {
+                "modification": "Added AnswerGenerate operator to generate step-by-step reasoning before using Custom for final answer extraction, and modified the Custom instruction to focus on extracting the final answer concisely.",
+                "score": 0.7322380952380952
+            }
+        },
+        "failure": {}
+    },
+    "2": {
+        "score": 0.7322380952380952,
+        "success": {
+            "3": {
+                "modification": "Added ScEnsemble operator to select the most consistent answer from multiple reasoning paths, improving robustness and accuracy.",
+                "score": 0.7715224089635854
+            }
+        },
+        "failure": {}
+    }
+}

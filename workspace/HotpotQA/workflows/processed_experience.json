@@ -1,0 +1,12 @@
+{
+    "1": {
+        "score": 0.165547566788483,
+        "success": {
+            "3": {
+                "modification": "Added AnswerGenerate operator to generate a step-by-step reasoning before the final answer, and modified the Custom instruction to enforce a concise answer format with explicit extraction.",
+                "score": 0.8039294513965567
+            }
+        },
+        "failure": {}
+    }
+}
